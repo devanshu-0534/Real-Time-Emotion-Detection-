@@ -1,0 +1,140 @@
+{
+  "audio_path": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\backend\\uploads\\extracted\\20250609_222444_1e4f81d6\\report\\preprocessed_audio_20250609_222838.wav",
+  "duration": 20.8,
+  "segments_analyzed": 7,
+  "segment_duration": 3.0,
+  "emotion_data": [
+    {
+      "timestamp": 0.0,
+      "emotions": {
+        "angry": 0.12880676984786987,
+        "calm": 0.12396680563688278,
+        "disgust": 0.11622936278581619,
+        "fearful": 0.13036547601222992,
+        "happy": 0.12042444199323654,
+        "neutral": 0.1329231560230255,
+        "sad": 0.12247231602668762,
+        "surprised": 0.12481161952018738
+      },
+      "dominant_emotion": "neutral"
+    },
+    {
+      "timestamp": 3.0,
+      "emotions": {
+        "angry": 0.12370806187391281,
+        "calm": 0.12243282049894333,
+        "disgust": 0.12107962369918823,
+        "fearful": 0.1304316222667694,
+        "happy": 0.12256541103124619,
+        "neutral": 0.13034628331661224,
+        "sad": 0.12410955876111984,
+        "surprised": 0.12532655894756317
+      },
+      "dominant_emotion": "fearful"
+    },
+    {
+      "timestamp": 6.0,
+      "emotions": {
+        "angry": 0.13427414000034332,
+        "calm": 0.13088294863700867,
+        "disgust": 0.11818733811378479,
+        "fearful": 0.12153641134500504,
+        "happy": 0.12297382950782776,
+        "neutral": 0.12940478324890137,
+        "sad": 0.122700534760952,
+        "surprised": 0.12003997713327408
+      },
+      "dominant_emotion": "angry"
+    },
+    {
+      "timestamp": 9.0,
+      "emotions": {
+        "angry": 0.13097864389419556,
+        "calm": 0.13327614963054657,
+        "disgust": 0.11150431632995605,
+        "fearful": 0.12016353756189346,
+        "happy": 0.12557995319366455,
+        "neutral": 0.13339166343212128,
+        "sad": 0.12388938665390015,
+        "surprised": 0.12121632695198059
+      },
+      "dominant_emotion": "neutral"
+    },
+    {
+      "timestamp": 12.0,
+      "emotions": {
+        "angry": 0.12819792330265045,
+        "calm": 0.12433362752199173,
+        "disgust": 0.11764533072710037,
+        "fearful": 0.13300721347332,
+        "happy": 0.10999851673841476,
+        "neutral": 0.13659963011741638,
+        "sad": 0.12507855892181396,
+        "surprised": 0.1251392960548401
+      },
+      "dominant_emotion": "neutral"
+    },
+    {
+      "timestamp": 15.0,
+      "emotions": {
+        "angry": 0.1296561360359192,
+        "calm": 0.13008075952529907,
+        "disgust": 0.11671385169029236,
+        "fearful": 0.12430078536272049,
+        "happy": 0.1225159540772438,
+        "neutral": 0.13095654547214508,
+        "sad": 0.12417501211166382,
+        "surprised": 0.1216009259223938
+      },
+      "dominant_emotion": "neutral"
+    },
+    {
+      "timestamp": 18.0,
+      "emotions": {
+        "angry": 0.1307784765958786,
+        "calm": 0.12506438791751862,
+        "disgust": 0.11999073624610901,
+        "fearful": 0.12781290709972382,
+        "happy": 0.1221248209476471,
+        "neutral": 0.12710599601268768,
+        "sad": 0.12414181977510452,
+        "surprised": 0.12298083305358887
+      },
+      "dominant_emotion": "angry"
+    }
+  ],
+  "emotion_peaks": {
+    "angry": {
+      "score": 0.13427414000034332,
+      "time": 6.0
+    },
+    "calm": {
+      "score": 0.13327614963054657,
+      "time": 9.0
+    },
+    "disgust": {
+      "score": 0.12107962369918823,
+      "time": 3.0
+    },
+    "fearful": {
+      "score": 0.13300721347332,
+      "time": 12.0
+    },
+    "happy": {
+      "score": 0.12557995319366455,
+      "time": 9.0
+    },
+    "neutral": {
+      "score": 0.13659963011741638,
+      "time": 12.0
+    },
+    "sad": {
+      "score": 0.12507855892181396,
+      "time": 12.0
+    },
+    "surprised": {
+      "score": 0.12532655894756317,
+      "time": 3.0
+    }
+  }
+}

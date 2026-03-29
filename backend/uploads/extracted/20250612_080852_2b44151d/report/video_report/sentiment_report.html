@@ -1,0 +1,241 @@
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Video Sentiment Analysis Report</title>
+            <style>
+                body {
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    line-height: 1.6;
+                    color: #333;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    padding: 20px;
+                    background-color: #f8f9fa;
+                }
+                header {
+                    background-color: #343a40;
+                    color: white;
+                    padding: 20px;
+                    border-radius: 5px;
+                    margin-bottom: 30px;
+                    text-align: center;
+                }
+                h1, h2, h3 {
+                    color: #343a40;
+                }
+                .summary-container {
+                    display: flex;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    margin-bottom: 30px;
+                }
+                .summary-card {
+                    background-color: white;
+                    border-radius: 5px;
+                    padding: 20px;
+                    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                    width: 45%;
+                    margin-bottom: 20px;
+                }
+                .top-emotions {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 30px;
+                    flex-wrap: wrap;
+                }
+                .emotion-card {
+                    background-color: white;
+                    border-radius: 5px;
+                    padding: 15px;
+                    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                    width: 30%;
+                    text-align: center;
+                    margin-bottom: 15px;
+                }
+                .chart-container {
+                    display: flex;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    margin-bottom: 30px;
+                }
+                .chart {
+                    background-color: white;
+                    border-radius: 5px;
+                    padding: 20px;
+                    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                    width: 100%;
+                    margin-bottom: 30px;
+                    text-align: center;
+                }
+                .chart img {
+                    max-width: 100%;
+                    height: auto;
+                }
+                .snapshot-gallery {
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-around;
+                    margin-bottom: 30px;
+                }
+                .snapshot-card {
+                    width: 30%;
+                    background-color: white;
+                    border-radius: 5px;
+                    margin-bottom: 20px;
+                    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                    overflow: hidden;
+                }
+                .snapshot-card img {
+                    width: 100%;
+                    height: auto;
+                }
+                .snapshot-caption {
+                    padding: 10px;
+                    text-align: center;
+                }
+                footer {
+                    text-align: center;
+                    margin-top: 50px;
+                    padding: 20px;
+                    background-color: #343a40;
+                    color: white;
+                    border-radius: 5px;
+                }
+                @media (max-width: 768px) {
+                    .summary-card, .emotion-card, .snapshot-card {
+                        width: 100%;
+                    }
+                }
+            </style>
+        </head>
+        <body>
+            <header>
+                <h1>Video Sentiment Analysis Report</h1>
+                <p>Generated on 2025-06-12 08:09:43</p>
+            </header>
+            
+            <div class="summary-container">
+                <div class="summary-card">
+                    <h2>Video Information</h2>
+                    <p><strong>File:</strong> preprocessed_20250612_080852.mp4</p>
+                    <p><strong>Duration:</strong> 10.56 seconds</p>
+                    <p><strong>Frames Analyzed:</strong> 312</p>
+                </div>
+                <div class="summary-card">
+                    <h2>Analysis Summary</h2>
+                    <p>This report presents a detailed analysis of emotions detected in the video.</p>
+                    <p>The analysis was performed using DeepFace with a sampling rate of 1 frame(s).</p>
+                </div>
+            </div>
+            
+            <h2>Top Detected Emotions</h2>
+            <div class="top-emotions">
+                
+            <div class="emotion-card">
+                <h3>Neutral</h3>
+                <p>67.3% of video</p>
+                <p>7.11 seconds</p>
+            </div>
+            
+            <div class="emotion-card">
+                <h3>Happy</h3>
+                <p>18.9% of video</p>
+                <p>2.00 seconds</p>
+            </div>
+            
+            <div class="emotion-card">
+                <h3>Sad</h3>
+                <p>9.3% of video</p>
+                <p>0.98 seconds</p>
+            </div>
+            
+            </div>
+            
+            <div class="chart-container">
+                <div class="chart">
+                    <h2>Emotion Timeline</h2>
+                    <p>This chart shows how emotions change throughout the video.</p>
+                    <img src="emotion_timeline.png" alt="Emotion Timeline">
+                </div>
+                
+                <div class="chart">
+                    <h2>Emotion Distribution</h2>
+                    <p>The pie chart shows the overall distribution of dominant emotions in the video.</p>
+                    <img src="emotion_distribution.png" alt="Emotion Distribution">
+                </div>
+                
+                <div class="chart">
+                    <h2>Emotion Duration</h2>
+                    <p>Time spent on each dominant emotion throughout the video.</p>
+                    <img src="emotion_duration.png" alt="Emotion Duration">
+                </div>
+            </div>
+            
+            <h2>Emotional Highlights</h2><div class='snapshot-gallery'>
+                    <div class='snapshot-card'>
+                        <img src='emotion_snapshots/peak_angry_7.65s.jpg' alt='Peak angry'>
+                        <div class='snapshot-caption'>
+                            <p><strong>Angry</strong> at 7.65s</p>
+                            <p>Score: 93.36</p>
+                        </div>
+                    </div>
+                    
+                    <div class='snapshot-card'>
+                        <img src='emotion_snapshots/peak_disgust_7.96s.jpg' alt='Peak disgust'>
+                        <div class='snapshot-caption'>
+                            <p><strong>Disgust</strong> at 7.96s</p>
+                            <p>Score: 0.36</p>
+                        </div>
+                    </div>
+                    
+                    <div class='snapshot-card'>
+                        <img src='emotion_snapshots/peak_fear_8.80s.jpg' alt='Peak fear'>
+                        <div class='snapshot-caption'>
+                            <p><strong>Fear</strong> at 8.80s</p>
+                            <p>Score: 18.54</p>
+                        </div>
+                    </div>
+                    
+                    <div class='snapshot-card'>
+                        <img src='emotion_snapshots/peak_happy_9.31s.jpg' alt='Peak happy'>
+                        <div class='snapshot-caption'>
+                            <p><strong>Happy</strong> at 9.31s</p>
+                            <p>Score: 99.95</p>
+                        </div>
+                    </div>
+                    
+                    <div class='snapshot-card'>
+                        <img src='emotion_snapshots/peak_sad_7.25s.jpg' alt='Peak sad'>
+                        <div class='snapshot-caption'>
+                            <p><strong>Sad</strong> at 7.25s</p>
+                            <p>Score: 92.76</p>
+                        </div>
+                    </div>
+                    
+                    <div class='snapshot-card'>
+                        <img src='emotion_snapshots/peak_surprise_5.32s.jpg' alt='Peak surprise'>
+                        <div class='snapshot-caption'>
+                            <p><strong>Surprise</strong> at 5.32s</p>
+                            <p>Score: 21.63</p>
+                        </div>
+                    </div>
+                    
+                    <div class='snapshot-card'>
+                        <img src='emotion_snapshots/peak_neutral_0.17s.jpg' alt='Peak neutral'>
+                        <div class='snapshot-caption'>
+                            <p><strong>Neutral</strong> at 0.17s</p>
+                            <p>Score: 99.96</p>
+                        </div>
+                    </div>
+                    </div>
+            
+            <footer>
+                <p>Video Sentiment Analysis Report | &copy; 2025</p>
+                <p>Created with VideoSentimentAnalyzer</p>
+            </footer>
+        </body>
+        </html>
+        

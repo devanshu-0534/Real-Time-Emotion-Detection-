@@ -1,0 +1,11 @@
+{
+    "original_video": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\backend\\uploads\\extracted\\20250609_222444_1e4f81d6\\video_0ad8b81a-8220-4955-9484-2b06a505c8d2.mp4",
+    "preprocessed_video": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\backend\\uploads\\extracted\\20250609_222444_1e4f81d6\\report\\preprocessed_20250609_222452.mp4",
+    "preprocessing_timestamp": "2025-06-09T22:25:24.524367",
+    "preprocessing_steps": [
+        "Brightness and contrast adjustment",
+        "Noise reduction",
+        "Face detection and highlighting",
+        "Color correction with CLAHE"
+    ]
+}

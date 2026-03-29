@@ -1,0 +1,45 @@
+{
+  "original": {
+    "sample_rate": 48000,
+    "duration": 20.8,
+    "shape": [
+      998400
+    ]
+  },
+  "steps": [
+    {
+      "name": "resample",
+      "params": {
+        "target_sr": 16000
+      }
+    },
+    {
+      "name": "noise_reduction",
+      "params": {
+        "method": "spectral_gating"
+      }
+    },
+    {
+      "name": "normalize",
+      "params": {
+        "method": "peak"
+      }
+    },
+    {
+      "name": "trim_silence",
+      "params": {
+        "top_db": 30
+      }
+    }
+  ],
+  "processed": {
+    "sample_rate": 16000,
+    "duration": 20.8,
+    "shape": [
+      332800
+    ]
+  },
+  "source_file": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\backend\\uploads\\extracted\\20250519_143434_0a6f0055\\audio_15874ce6-1890-428d-815a-b82d13c2419f.mp3",
+  "output_file": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\backend\\uploads\\extracted\\20250519_143434_0a6f0055\\report\\preprocessed_audio_20250519_143549.wav",
+  "timestamp": "20250519_143549"
+}

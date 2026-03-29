@@ -1,0 +1,75 @@
+<!-- File: project/templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Recorder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Video Recorder</h1>
+        
+        <div class="recording-section">
+            <div class="media-controls">
+                <button id="startRecording">Start Recording</button>
+                <button id="stopRecording" disabled>Stop Recording</button>
+                <video id="videoPlayback" controls style="display: none; max-width: 100%;"></video>
+            </div>
+            <button id="uploadVideo" style="display: none;">Upload Video</button>
+        </div>
+
+        <div class="file-upload-section">
+            <h2>Direct File Upload</h2>
+            <div class="upload-controls">
+                <input type="file" id="videoFileUpload" accept="video/*">
+                <button id="uploadVideoFile">Upload Video File</button>
+            </div>
+        </div>
+
+        <!-- Add Progress Section -->
+        <div id="progressSection" class="progress-section" style="display: none;">
+            <h2>Processing Status</h2>
+            <div class="progress-container">
+                <div class="progress-step">
+                    <div class="step-icon" id="videoPreprocessingIcon">1</div>
+                    <div class="step-label">Video Preprocessing</div>
+                    <div class="step-status" id="videoPreprocessingStatus">Pending</div>
+                </div>
+                <div class="progress-step">
+                    <div class="step-icon" id="videoAnalysisIcon">2</div>
+                    <div class="step-label">Video Analysis</div>
+                    <div class="step-status" id="videoAnalysisStatus">Pending</div>
+                </div>
+                <div class="progress-step">
+                    <div class="step-icon" id="audioPreprocessingIcon">3</div>
+                    <div class="step-label">Audio Preprocessing</div>
+                    <div class="step-status" id="audioPreprocessingStatus">Pending</div>
+                </div>
+                <div class="progress-step">
+                    <div class="step-icon" id="audioAnalysisIcon">4</div>
+                    <div class="step-label">Audio Analysis</div>
+                    <div class="step-status" id="audioAnalysisStatus">Pending</div>
+                </div>
+            </div>
+            <div id="currentOperation" class="current-operation">
+                Waiting to start processing...
+            </div>
+        </div>
+
+        <!-- Add Results Section -->
+        <div id="resultsSection" class="results-section" style="display: none;">
+            <h2>Analysis Results</h2>
+            <div class="results-container">
+                <div class="result-links">
+                    <button onclick="window.open('report/video_report/sentiment_report.html', '_blank')">View Video Analysis Report</button>
+                    <button onclick="window.open('report/audio_report/sentiment_report.html', '_blank')">View Audio Analysis Report</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

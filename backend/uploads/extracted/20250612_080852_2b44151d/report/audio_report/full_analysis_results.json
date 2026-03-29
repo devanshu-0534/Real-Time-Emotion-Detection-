@@ -1,0 +1,84 @@
+{
+  "audio_path": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\preprocessed_audio_20250612_080953.wav",
+  "duration": 7.104,
+  "segments_analyzed": 3,
+  "segment_duration": 3.0,
+  "emotion_data": [
+    {
+      "timestamp": 0.0,
+      "emotions": {
+        "angry": 0.13068853318691254,
+        "calm": 0.11870049685239792,
+        "disgust": 0.13248884677886963,
+        "fearful": 0.1179097518324852,
+        "happy": 0.13433481752872467,
+        "neutral": 0.12347380071878433,
+        "sad": 0.12746655941009521,
+        "surprised": 0.11493715643882751
+      },
+      "dominant_emotion": "happy"
+    },
+    {
+      "timestamp": 3.0,
+      "emotions": {
+        "angry": 0.13625918328762054,
+        "calm": 0.11723603308200836,
+        "disgust": 0.12032411992549896,
+        "fearful": 0.1176999881863594,
+        "happy": 0.1332683563232422,
+        "neutral": 0.12170501798391342,
+        "sad": 0.12492455542087555,
+        "surprised": 0.1285826712846756
+      },
+      "dominant_emotion": "angry"
+    },
+    {
+      "timestamp": 6.0,
+      "emotions": {
+        "angry": 0.12384544312953949,
+        "calm": 0.1256844401359558,
+        "disgust": 0.1229131892323494,
+        "fearful": 0.12787140905857086,
+        "happy": 0.12091318517923355,
+        "neutral": 0.12014967203140259,
+        "sad": 0.12716840207576752,
+        "surprised": 0.1314542442560196
+      },
+      "dominant_emotion": "surprised"
+    }
+  ],
+  "emotion_peaks": {
+    "angry": {
+      "score": 0.13625918328762054,
+      "time": 3.0
+    },
+    "calm": {
+      "score": 0.1256844401359558,
+      "time": 6.0
+    },
+    "disgust": {
+      "score": 0.13248884677886963,
+      "time": 0.0
+    },
+    "fearful": {
+      "score": 0.12787140905857086,
+      "time": 6.0
+    },
+    "happy": {
+      "score": 0.13433481752872467,
+      "time": 0.0
+    },
+    "neutral": {
+      "score": 0.12347380071878433,
+      "time": 0.0
+    },
+    "sad": {
+      "score": 0.12746655941009521,
+      "time": 0.0
+    },
+    "surprised": {
+      "score": 0.1314542442560196,
+      "time": 6.0
+    }
+  }
+}

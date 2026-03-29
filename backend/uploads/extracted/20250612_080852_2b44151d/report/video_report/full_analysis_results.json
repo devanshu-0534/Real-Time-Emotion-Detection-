@@ -1,0 +1,4413 @@
+{
+  "video_path": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\preprocessed_20250612_080852.mp4",
+  "duration": 10.563022649558182,
+  "frames_analyzed": 312,
+  "sampling_rate": 1,
+  "emotion_peaks": {
+    "angry": {
+      "score": 93.36325526237488,
+      "time": 7.651420252564581,
+      "snapshot": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\video_report\\emotion_snapshots\\peak_angry_7.65s.jpg"
+    },
+    "disgust": {
+      "score": 0.3568812273442745,
+      "time": 7.956122828994143,
+      "snapshot": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\video_report\\emotion_snapshots\\peak_disgust_7.96s.jpg"
+    },
+    "fear": {
+      "score": 18.53545308113098,
+      "time": 8.802518874631819,
+      "snapshot": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\video_report\\emotion_snapshots\\peak_fear_8.80s.jpg"
+    },
+    "happy": {
+      "score": 99.94774460792542,
+      "time": 9.310356502014423,
+      "snapshot": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\video_report\\emotion_snapshots\\peak_happy_9.31s.jpg"
+    },
+    "sad": {
+      "score": 92.76193380355835,
+      "time": 7.245150150658496,
+      "snapshot": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\video_report\\emotion_snapshots\\peak_sad_7.25s.jpg"
+    },
+    "surprise": {
+      "score": 21.629562973976135,
+      "time": 5.315367166604598,
+      "snapshot": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\video_report\\emotion_snapshots\\peak_surprise_5.32s.jpg"
+    },
+    "neutral": {
+      "score": 99.9561607837677,
+      "time": 0.16927920912753497,
+      "snapshot": "D:\\Final Year Project\\Project_4\\emotion-analysis-project\\Draft 5\\BKP2\\backend\\uploads\\extracted\\20250612_080852_2b44151d\\report\\video_report\\emotion_snapshots\\peak_neutral_0.17s.jpg"
+    }
+  },
+  "emotion_data": [
+    {
+      "frame": 0,
+      "timestamp": 0.0,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.07329313666559756,
+        "disgust": 2.410651400719388e-08,
+        "fear": 0.026125411386601627,
+        "happy": 0.005922680065850727,
+        "sad": 0.6502078380435705,
+        "surprise": 0.0003065099235755042,
+        "neutral": 99.24414157867432
+      }
+    },
+    {
+      "frame": 1,
+      "timestamp": 0.033855841825506994,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0064900821598712355,
+        "disgust": 2.3848067617904256e-09,
+        "fear": 0.007537980854976922,
+        "happy": 0.030973792308941483,
+        "sad": 0.13505681417882442,
+        "surprise": 0.010470690176589414,
+        "neutral": 99.80947375297546
+      }
+    },
+    {
+      "frame": 2,
+      "timestamp": 0.06771168365101399,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03095983886758768,
+        "disgust": 2.38827912665247e-09,
+        "fear": 0.041562597765593096,
+        "happy": 0.059789038567336715,
+        "sad": 0.3374518329248925,
+        "surprise": 0.04163497899625325,
+        "neutral": 99.48860403827453
+      }
+    },
+    {
+      "frame": 3,
+      "timestamp": 0.10156752547652098,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.025000514904999133,
+        "disgust": 3.2877157818499394e-10,
+        "fear": 0.01256367761322797,
+        "happy": 0.010389236450345379,
+        "sad": 0.11661119755647764,
+        "surprise": 0.012831418317473281,
+        "neutral": 99.8226046456459
+      }
+    },
+    {
+      "frame": 4,
+      "timestamp": 0.13542336730202797,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.024953234242275357,
+        "disgust": 4.4069782545452796e-10,
+        "fear": 0.01370273093925789,
+        "happy": 0.014274903514888138,
+        "sad": 0.13522705994546413,
+        "surprise": 0.015043163148220628,
+        "neutral": 99.79680180549622
+      }
+    },
+    {
+      "frame": 5,
+      "timestamp": 0.16927920912753497,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.005244777639745735,
+        "disgust": 6.654856245062735e-11,
+        "fear": 0.0019348355635884218,
+        "happy": 0.0021633615688188,
+        "sad": 0.032215105602517724,
+        "surprise": 0.0022812961105955765,
+        "neutral": 99.9561607837677
+      }
+    },
+    {
+      "frame": 6,
+      "timestamp": 0.20313505095304196,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03374558291397989,
+        "disgust": 5.965286598019759e-09,
+        "fear": 0.020137266255915165,
+        "happy": 0.0028250220566405915,
+        "sad": 0.09284620173275471,
+        "surprise": 0.005040157702751458,
+        "neutral": 99.84540939331055
+      }
+    },
+    {
+      "frame": 7,
+      "timestamp": 0.23699089277854896,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.006846110773039982,
+        "disgust": 6.366429050608247e-08,
+        "fear": 0.014119727711658925,
+        "happy": 0.883428193628788,
+        "sad": 0.09214460733346641,
+        "surprise": 0.029089878080412745,
+        "neutral": 98.97437691688538
+      }
+    },
+    {
+      "frame": 8,
+      "timestamp": 0.27084673460405595,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.003834187737083994,
+        "disgust": 1.68366043329371e-08,
+        "fear": 0.007749586802674457,
+        "happy": 1.0171611793339252,
+        "sad": 0.05740603664889932,
+        "surprise": 0.020401888468768448,
+        "neutral": 98.89344573020935
+      }
+    },
+    {
+      "frame": 9,
+      "timestamp": 0.30470257642956294,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.20384278614073992,
+        "disgust": 3.0660976335639134e-05,
+        "fear": 1.0602100752294064,
+        "happy": 17.049145698547363,
+        "sad": 7.3533616960048676,
+        "surprise": 0.2426832215860486,
+        "neutral": 74.09072518348694
+      }
+    },
+    {
+      "frame": 10,
+      "timestamp": 0.33855841825506994,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.008915506427262361,
+        "disgust": 1.2317754495621456e-08,
+        "fear": 0.009147932541526559,
+        "happy": 30.311574358437916,
+        "sad": 0.0321909280589031,
+        "surprise": 2.150214405370617,
+        "neutral": 67.48795911597962
+      }
+    },
+    {
+      "frame": 11,
+      "timestamp": 0.37241426008057693,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.021813501371070743,
+        "disgust": 5.41970557321747e-07,
+        "fear": 0.003381269925739616,
+        "happy": 20.500442385673523,
+        "sad": 0.05732444114983082,
+        "surprise": 0.3948467317968607,
+        "neutral": 79.02219295501709
+      }
+    },
+    {
+      "frame": 12,
+      "timestamp": 0.4062701019060839,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.019867721672106185,
+        "disgust": 2.838796858902213e-07,
+        "fear": 0.005214141962434937,
+        "happy": 22.244216830227753,
+        "sad": 0.0710444265569685,
+        "surprise": 0.7652351651805442,
+        "neutral": 76.89441717929635
+      }
+    },
+    {
+      "frame": 13,
+      "timestamp": 0.4401259437315909,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0214792977203615,
+        "disgust": 2.5908371004135233e-07,
+        "fear": 0.00846215189085342,
+        "happy": 30.678269267082214,
+        "sad": 0.09961219038814306,
+        "surprise": 0.502480985596776,
+        "neutral": 68.68969202041626
+      }
+    },
+    {
+      "frame": 14,
+      "timestamp": 0.4739817855570979,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.006119273166405037,
+        "disgust": 1.513379865869524e-07,
+        "fear": 0.0023794602384441532,
+        "happy": 33.810290694236755,
+        "sad": 0.05425178678706288,
+        "surprise": 0.21306341513991356,
+        "neutral": 65.91389179229736
+      }
+    },
+    {
+      "frame": 15,
+      "timestamp": 0.5078376273826049,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.010302098235115409,
+        "disgust": 2.93397550699126e-07,
+        "fear": 0.0031425373890670016,
+        "happy": 38.80550563335419,
+        "sad": 0.13159937225282192,
+        "surprise": 0.699059059843421,
+        "neutral": 60.3503942489624
+      }
+    },
+    {
+      "frame": 16,
+      "timestamp": 0.5416934692081119,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.00961557452683337,
+        "disgust": 7.890456288350833e-07,
+        "fear": 0.0021564665075857192,
+        "happy": 27.890190482139587,
+        "sad": 0.10843849740922451,
+        "surprise": 0.0584076507948339,
+        "neutral": 71.93118929862976
+      }
+    },
+    {
+      "frame": 17,
+      "timestamp": 0.5755493110336188,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.001710842116153799,
+        "disgust": 3.128031611510096e-07,
+        "fear": 0.00013867876305084792,
+        "happy": 94.21899318695068,
+        "sad": 0.02640061138663441,
+        "surprise": 0.0021139259843039326,
+        "neutral": 5.750643834471703
+      }
+    },
+    {
+      "frame": 18,
+      "timestamp": 0.6094051528591259,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.06824284209869802,
+        "disgust": 3.6063653396922746e-06,
+        "fear": 0.005030479223933071,
+        "happy": 96.61906361579895,
+        "sad": 0.41267634369432926,
+        "surprise": 0.06492374814115465,
+        "neutral": 2.8300557285547256
+      }
+    },
+    {
+      "frame": 19,
+      "timestamp": 0.6432609946846328,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.04554950904069733,
+        "disgust": 2.9472336610583075e-07,
+        "fear": 0.00019718308899866147,
+        "happy": 99.46509010015843,
+        "sad": 0.05485884540534372,
+        "surprise": 0.0022071363770976137,
+        "neutral": 0.43209474039438484
+      }
+    },
+    {
+      "frame": 20,
+      "timestamp": 0.6771168365101399,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0027825288591778892,
+        "disgust": 1.9323620953517472e-08,
+        "fear": 3.1898715241342503e-05,
+        "happy": 97.0096532094892,
+        "sad": 0.004140641119445615,
+        "surprise": 0.0027649485105873,
+        "neutral": 2.980622852668422
+      }
+    },
+    {
+      "frame": 21,
+      "timestamp": 0.7109726783356468,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.13255570083856583,
+        "disgust": 2.2351946071808015e-06,
+        "fear": 0.017488020239397883,
+        "happy": 96.83496952056885,
+        "sad": 0.15741033712401986,
+        "surprise": 0.28516382444649935,
+        "neutral": 2.572409249842167
+      }
+    },
+    {
+      "frame": 22,
+      "timestamp": 0.7448285201611539,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.09740231325849891,
+        "disgust": 3.058283404300255e-07,
+        "fear": 0.0004191393600194715,
+        "happy": 99.56183433532715,
+        "sad": 0.05002219113521278,
+        "surprise": 0.009338635572930798,
+        "neutral": 0.28098709881305695
+      }
+    },
+    {
+      "frame": 23,
+      "timestamp": 0.7786843619866608,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.004456686921979266,
+        "disgust": 1.438967364435464e-07,
+        "fear": 0.000665103828931246,
+        "happy": 93.67511830777634,
+        "sad": 0.022614648225565893,
+        "surprise": 0.02169501660483057,
+        "neutral": 6.275450067248944
+      }
+    },
+    {
+      "frame": 24,
+      "timestamp": 0.8125402038121678,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.1209188396833944,
+        "disgust": 1.6612313506729294e-05,
+        "fear": 0.49675918518116297,
+        "happy": 41.68966611500574,
+        "sad": 1.0386450523012938,
+        "surprise": 6.542891298877156,
+        "neutral": 50.111103071105845
+      }
+    },
+    {
+      "frame": 25,
+      "timestamp": 0.8463960456376748,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0002856253559002653,
+        "disgust": 2.4237156726059084e-07,
+        "fear": 0.0004255671228747815,
+        "happy": 95.8911120891571,
+        "sad": 0.017424796533305198,
+        "surprise": 0.00644759347778745,
+        "neutral": 4.0843091905117035
+      }
+    },
+    {
+      "frame": 26,
+      "timestamp": 0.8802518874631818,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03587320679798722,
+        "disgust": 7.691428294265279e-06,
+        "fear": 0.5174364894628525,
+        "happy": 8.138912916183472,
+        "sad": 2.186428941786289,
+        "surprise": 0.2555656246840954,
+        "neutral": 88.8657808303833
+      }
+    },
+    {
+      "frame": 27,
+      "timestamp": 0.9141077292886888,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.043688114965334535,
+        "disgust": 1.774844982094237e-06,
+        "fear": 0.23530949838459492,
+        "happy": 8.901723474264145,
+        "sad": 2.705097943544388,
+        "surprise": 0.02676914446055889,
+        "neutral": 88.08740973472595
+      }
+    },
+    {
+      "frame": 28,
+      "timestamp": 0.9479635711141958,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.1557346316985786,
+        "disgust": 9.778261755855056e-06,
+        "fear": 0.44069760479032993,
+        "happy": 2.5436462834477425,
+        "sad": 3.6771096289157867,
+        "surprise": 0.034122151555493474,
+        "neutral": 93.14868450164795
+      }
+    },
+    {
+      "frame": 29,
+      "timestamp": 0.9818194129397028,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.22100121714174747,
+        "disgust": 1.0521122817408468e-05,
+        "fear": 0.48751411959528923,
+        "happy": 0.34412958193570375,
+        "sad": 4.528314992785454,
+        "surprise": 0.07143302354961634,
+        "neutral": 94.34759616851807
+      }
+    },
+    {
+      "frame": 30,
+      "timestamp": 1.0156752547652097,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.028102844953536987,
+        "disgust": 5.000283564982055e-06,
+        "fear": 0.4655451513826847,
+        "happy": 22.284376621246338,
+        "sad": 2.867261879146099,
+        "surprise": 0.14018877409398556,
+        "neutral": 74.21451807022095
+      }
+    },
+    {
+      "frame": 31,
+      "timestamp": 1.0495310965907167,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.009092238550021746,
+        "disgust": 2.299057558930533e-07,
+        "fear": 0.024562110757501632,
+        "happy": 0.39394372103289116,
+        "sad": 0.34367836174477795,
+        "surprise": 0.027792705402275276,
+        "neutral": 99.20092830646892
+      }
+    },
+    {
+      "frame": 32,
+      "timestamp": 1.0833869384162238,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.018960698798764497,
+        "disgust": 2.2164021729054184e-06,
+        "fear": 0.1988987671211362,
+        "happy": 1.4139406383037567,
+        "sad": 0.6713006179779768,
+        "surprise": 0.30562037136405706,
+        "neutral": 97.391277551651
+      }
+    },
+    {
+      "frame": 33,
+      "timestamp": 1.1172427802417308,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0186586519703269,
+        "disgust": 2.3328674103595404e-06,
+        "fear": 0.18654908053576946,
+        "happy": 15.137866139411926,
+        "sad": 1.2292271479964256,
+        "surprise": 0.11446624994277954,
+        "neutral": 83.31323266029358
+      }
+    },
+    {
+      "frame": 34,
+      "timestamp": 1.1510986220672377,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.06179618067108095,
+        "disgust": 1.4413062388030085e-05,
+        "fear": 0.1492437208071351,
+        "happy": 0.5634561646729708,
+        "sad": 2.7179911732673645,
+        "surprise": 0.018886866746470332,
+        "neutral": 96.48861289024353
+      }
+    },
+    {
+      "frame": 35,
+      "timestamp": 1.1849544638927447,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.34015872214935555,
+        "disgust": 0.0003560434136794912,
+        "fear": 0.2831746061548356,
+        "happy": 0.3559017300398189,
+        "sad": 4.328211282385068,
+        "surprise": 0.007194631026784317,
+        "neutral": 94.68500582486426
+      }
+    },
+    {
+      "frame": 36,
+      "timestamp": 1.2188103057182518,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.06140904733911157,
+        "disgust": 1.0461467780942257e-05,
+        "fear": 0.038374398718588054,
+        "happy": 0.029733803239651024,
+        "sad": 0.6746774539351463,
+        "surprise": 0.0038218789995880798,
+        "neutral": 99.1919755935669
+      }
+    },
+    {
+      "frame": 37,
+      "timestamp": 1.2526661475437588,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.07799257174276243,
+        "disgust": 6.09352649132834e-07,
+        "fear": 0.011364032202212196,
+        "happy": 0.002419209848581283,
+        "sad": 0.6469102030640962,
+        "surprise": 0.0001873601261457527,
+        "neutral": 99.26112885839515
+      }
+    },
+    {
+      "frame": 38,
+      "timestamp": 1.2865219893692657,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.11959735551311705,
+        "disgust": 1.523653516467022e-07,
+        "fear": 0.01514014965525789,
+        "happy": 0.00106580807355276,
+        "sad": 0.8097310101825601,
+        "surprise": 0.00022583855279713626,
+        "neutral": 99.0542411240483
+      }
+    },
+    {
+      "frame": 39,
+      "timestamp": 1.3203778311947727,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.05962415598332882,
+        "disgust": 2.4011879151686344e-07,
+        "fear": 0.020191291696392,
+        "happy": 0.004119115328649059,
+        "sad": 0.37647346034646034,
+        "surprise": 0.0009520382263872307,
+        "neutral": 99.53864216804504
+      }
+    },
+    {
+      "frame": 40,
+      "timestamp": 1.3542336730202797,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.13222257839515805,
+        "disgust": 2.3424338024824465e-07,
+        "fear": 0.01976773055503145,
+        "happy": 0.0017955784642254002,
+        "sad": 1.3789457269012928,
+        "surprise": 9.089049513022474e-05,
+        "neutral": 98.46717715263367
+      }
+    },
+    {
+      "frame": 41,
+      "timestamp": 1.3880895148457866,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.02841906971298158,
+        "disgust": 5.099583602619084e-09,
+        "fear": 0.0029540433388319798,
+        "happy": 0.00030962671644374495,
+        "sad": 0.22876812145113945,
+        "surprise": 5.784507948192186e-05,
+        "neutral": 99.73949193954468
+      }
+    },
+    {
+      "frame": 42,
+      "timestamp": 1.4219453566712936,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.10061647644215682,
+        "disgust": 9.767742058965533e-09,
+        "fear": 0.07894978514200658,
+        "happy": 0.0002501059874620714,
+        "sad": 0.23278551166716288,
+        "surprise": 0.000437012412148802,
+        "neutral": 99.58696362894557
+      }
+    },
+    {
+      "frame": 43,
+      "timestamp": 1.4558011984968007,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.23587424316997785,
+        "disgust": 6.763702179583548e-06,
+        "fear": 1.5104511721701128,
+        "happy": 0.010930386557751092,
+        "sad": 6.00659622291304,
+        "surprise": 0.0021940389558845136,
+        "neutral": 92.23394943678078
+      }
+    },
+    {
+      "frame": 44,
+      "timestamp": 1.4896570403223077,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.14349806279304997,
+        "disgust": 8.038771194905084e-06,
+        "fear": 0.08060996668323676,
+        "happy": 0.008011430077237565,
+        "sad": 1.3804720606191194,
+        "surprise": 0.00043586622138257436,
+        "neutral": 98.38696708601518
+      }
+    },
+    {
+      "frame": 45,
+      "timestamp": 1.5235128821478146,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0981663412252868,
+        "disgust": 1.7955828117695229e-06,
+        "fear": 0.40861338018556714,
+        "happy": 0.029622826279011444,
+        "sad": 1.937784928845461,
+        "surprise": 0.0025164661246154757,
+        "neutral": 97.52329573174093
+      }
+    },
+    {
+      "frame": 46,
+      "timestamp": 1.5573687239733216,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.4258489701896906,
+        "disgust": 8.704964784556068e-05,
+        "fear": 0.446911109611392,
+        "happy": 0.02159928990295157,
+        "sad": 5.505603924393654,
+        "surprise": 0.000910739618120715,
+        "neutral": 93.59903931617737
+      }
+    },
+    {
+      "frame": 47,
+      "timestamp": 1.5912245657988286,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.14758696779608727,
+        "disgust": 1.1795690113558521e-05,
+        "fear": 0.10553078027442098,
+        "happy": 0.011343106598360464,
+        "sad": 2.3955054581165314,
+        "surprise": 0.0004971949692844646,
+        "neutral": 97.33952283859253
+      }
+    },
+    {
+      "frame": 48,
+      "timestamp": 1.6250804076243357,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.26708568175647746,
+        "disgust": 1.7627552025136766e-06,
+        "fear": 0.11876928163807282,
+        "happy": 0.004503781651837775,
+        "sad": 1.7490743770643697,
+        "surprise": 0.00037910867817596804,
+        "neutral": 97.86018716455621
+      }
+    },
+    {
+      "frame": 49,
+      "timestamp": 1.6589362494498425,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.4185170400887728,
+        "disgust": 0.00010213760788246873,
+        "fear": 0.5325766745954752,
+        "happy": 0.05698886816389859,
+        "sad": 8.78719761967659,
+        "surprise": 0.0032073468901216984,
+        "neutral": 90.20140767097473
+      }
+    },
+    {
+      "frame": 50,
+      "timestamp": 1.6927920912753496,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.511640403419733,
+        "disgust": 1.1933485666304477e-05,
+        "fear": 0.21411159541457891,
+        "happy": 0.0039421447581844404,
+        "sad": 3.6683015525341034,
+        "surprise": 0.00039100214053178206,
+        "neutral": 95.60160636901855
+      }
+    },
+    {
+      "frame": 51,
+      "timestamp": 1.7266479331008566,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.7027700171297768,
+        "disgust": 3.25800325626187e-06,
+        "fear": 0.18264460528408227,
+        "happy": 0.0035773176306191303,
+        "sad": 4.363323600492048,
+        "surprise": 0.00017195653978097872,
+        "neutral": 94.74750819831989
+      }
+    },
+    {
+      "frame": 52,
+      "timestamp": 1.7605037749263637,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.505372229963541,
+        "disgust": 0.00011091997293988243,
+        "fear": 0.5896666552871466,
+        "happy": 0.027168623637408018,
+        "sad": 5.7262614369392395,
+        "surprise": 0.0029855273169232532,
+        "neutral": 93.14843416213989
+      }
+    },
+    {
+      "frame": 53,
+      "timestamp": 1.7943596167518705,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.36288001409202897,
+        "disgust": 5.0671329355096754e-05,
+        "fear": 0.16705993161707708,
+        "happy": 0.022458811756096736,
+        "sad": 6.683503489703148,
+        "surprise": 0.0006676262216874894,
+        "neutral": 92.76338176509033
+      }
+    },
+    {
+      "frame": 54,
+      "timestamp": 1.8282154585773776,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0833192840218544,
+        "disgust": 1.230976351962454e-05,
+        "fear": 0.14711868716403842,
+        "happy": 0.024695578031241894,
+        "sad": 2.106175385415554,
+        "surprise": 0.001953501850948669,
+        "neutral": 97.63672947883606
+      }
+    },
+    {
+      "frame": 55,
+      "timestamp": 1.8620713004028846,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.12045128969475627,
+        "disgust": 9.633276398801627e-07,
+        "fear": 0.03203308442607522,
+        "happy": 0.0021807705707033165,
+        "sad": 1.3976945541799068,
+        "surprise": 9.551175708111259e-05,
+        "neutral": 98.44754338264465
+      }
+    },
+    {
+      "frame": 56,
+      "timestamp": 1.8959271422283916,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.07068465347401798,
+        "disgust": 4.8659021700814264e-06,
+        "fear": 0.07415272411890328,
+        "happy": 0.008263136260211468,
+        "sad": 1.7108084633946419,
+        "surprise": 0.0010443764040246606,
+        "neutral": 98.13504219055176
+      }
+    },
+    {
+      "frame": 57,
+      "timestamp": 1.9297829840538985,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.07097576162777841,
+        "disgust": 2.0293715152774894e-06,
+        "fear": 0.04810813989024609,
+        "happy": 0.004238018664182164,
+        "sad": 1.2213707901537418,
+        "surprise": 0.0006901649612700567,
+        "neutral": 98.65461587905884
+      }
+    },
+    {
+      "frame": 58,
+      "timestamp": 1.9636388258794055,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.027497145132752674,
+        "disgust": 2.6845253667237183e-07,
+        "fear": 0.014153737224804577,
+        "happy": 0.0039288407742433425,
+        "sad": 0.2161985753787846,
+        "surprise": 0.0013042397503789402,
+        "neutral": 99.73691698752845
+      }
+    },
+    {
+      "frame": 59,
+      "timestamp": 1.9974946677049126,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.08892853511497378,
+        "disgust": 1.134020255477708e-06,
+        "fear": 0.09703413234092295,
+        "happy": 0.004178860399406403,
+        "sad": 1.9791631028056145,
+        "surprise": 0.0007621731128892861,
+        "neutral": 97.82993793487549
+      }
+    },
+    {
+      "frame": 60,
+      "timestamp": 2.0313505095304194,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.21564469207078218,
+        "disgust": 2.0309967041498567e-06,
+        "fear": 0.08556469692848623,
+        "happy": 0.0030239536499721,
+        "sad": 3.503423184156418,
+        "surprise": 0.00032300476959790103,
+        "neutral": 96.19202017784119
+      }
+    },
+    {
+      "frame": 61,
+      "timestamp": 2.0652063513559265,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.13280100701513803,
+        "disgust": 2.244722540039881e-06,
+        "fear": 0.0595737585095306,
+        "happy": 0.002789554704911539,
+        "sad": 1.1690997987568619,
+        "surprise": 0.00040061526987351985,
+        "neutral": 98.63532797869111
+      }
+    },
+    {
+      "frame": 62,
+      "timestamp": 2.0990621931814335,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.09005595347844064,
+        "disgust": 4.2770366803779325e-05,
+        "fear": 0.2641575876623392,
+        "happy": 0.2876801183447242,
+        "sad": 3.0598528683185577,
+        "surprise": 0.014096633822191507,
+        "neutral": 96.28411531448364
+      }
+    },
+    {
+      "frame": 63,
+      "timestamp": 2.1329180350069405,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.15486376360058784,
+        "disgust": 6.223872901500727e-05,
+        "fear": 0.2939307829365134,
+        "happy": 0.06689670262858272,
+        "sad": 1.0651566088199615,
+        "surprise": 0.013834444689564407,
+        "neutral": 98.40525388717651
+      }
+    },
+    {
+      "frame": 64,
+      "timestamp": 2.1667738768324476,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.2457055263221264,
+        "disgust": 0.00018618411559145898,
+        "fear": 0.5560878198593855,
+        "happy": 0.3081048605963588,
+        "sad": 3.533656895160675,
+        "surprise": 0.042347394628450274,
+        "neutral": 95.31391263008118
+      }
+    },
+    {
+      "frame": 65,
+      "timestamp": 2.2006297186579546,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.04272877194985486,
+        "disgust": 5.033391769541844e-06,
+        "fear": 0.19769899052989595,
+        "happy": 0.14952985184283832,
+        "sad": 1.1064301788592126,
+        "surprise": 0.038774327292932294,
+        "neutral": 98.46483487309993
+      }
+    },
+    {
+      "frame": 66,
+      "timestamp": 2.2344855604834617,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.06402871804311872,
+        "disgust": 4.781796292263607e-05,
+        "fear": 0.2859300933778286,
+        "happy": 0.20364541560411453,
+        "sad": 1.2705870904028416,
+        "surprise": 0.04477585316635668,
+        "neutral": 98.13098907470703
+      }
+    },
+    {
+      "frame": 67,
+      "timestamp": 2.2683414023089683,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.1312386672005753,
+        "disgust": 6.826965355832728e-06,
+        "fear": 0.16616930778588698,
+        "happy": 0.025464959679876845,
+        "sad": 0.6810664139578589,
+        "surprise": 0.025337851603163875,
+        "neutral": 98.97071713034613
+      }
+    },
+    {
+      "frame": 68,
+      "timestamp": 2.3021972441344754,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.05062949214157415,
+        "disgust": 1.250603890602703e-05,
+        "fear": 0.21180835418005908,
+        "happy": 0.1131092731272741,
+        "sad": 0.7892901548320147,
+        "surprise": 0.03796142053746703,
+        "neutral": 98.79719011766852
+      }
+    },
+    {
+      "frame": 69,
+      "timestamp": 2.3360530859599824,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.015914499817881733,
+        "disgust": 1.4603002362889583e-06,
+        "fear": 0.024421728448942304,
+        "happy": 0.07050089188851416,
+        "sad": 0.2178438939154148,
+        "surprise": 0.045483646681532264,
+        "neutral": 99.62583780288696
+      }
+    },
+    {
+      "frame": 70,
+      "timestamp": 2.3699089277854894,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.05373444873839617,
+        "disgust": 6.982335207794677e-05,
+        "fear": 0.30296582262963057,
+        "happy": 0.1154174329712987,
+        "sad": 0.7713494822382927,
+        "surprise": 0.0482063798699528,
+        "neutral": 98.70826005935669
+      }
+    },
+    {
+      "frame": 71,
+      "timestamp": 2.4037647696109965,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.050232079312999806,
+        "disgust": 9.302595160220223e-06,
+        "fear": 0.13874886453144936,
+        "happy": 0.03240275739112541,
+        "sad": 0.9887204163503895,
+        "surprise": 0.008974764739987387,
+        "neutral": 98.78091208821012
+      }
+    },
+    {
+      "frame": 72,
+      "timestamp": 2.4376206114365035,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.2404005642846563,
+        "disgust": 0.0001394569577673348,
+        "fear": 0.4483074682687204,
+        "happy": 0.25608205831539976,
+        "sad": 3.5177344690403025,
+        "surprise": 0.11705773183302473,
+        "neutral": 95.42027684571009
+      }
+    },
+    {
+      "frame": 73,
+      "timestamp": 2.4714764532620106,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.124397745821625,
+        "disgust": 3.256338532153791e-07,
+        "fear": 0.17999049741774797,
+        "happy": 0.01887208200059831,
+        "sad": 0.6520160473883152,
+        "surprise": 0.03362464776728302,
+        "neutral": 98.99110198020935
+      }
+    },
+    {
+      "frame": 74,
+      "timestamp": 2.5053322950875176,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.44430203590107176,
+        "disgust": 8.768587872198782e-05,
+        "fear": 0.5109103235399916,
+        "happy": 0.05352501494400292,
+        "sad": 2.9337892194860706,
+        "surprise": 0.018790535642853268,
+        "neutral": 96.03859758607135
+      }
+    },
+    {
+      "frame": 75,
+      "timestamp": 2.5391881369130243,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.022642685402307534,
+        "disgust": 2.6915635770199613e-06,
+        "fear": 0.04559619682203661,
+        "happy": 0.021276149886356288,
+        "sad": 0.44822388206266656,
+        "surprise": 0.010759044294086131,
+        "neutral": 99.45150014469029
+      }
+    },
+    {
+      "frame": 76,
+      "timestamp": 2.5730439787385313,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.01995543253342405,
+        "disgust": 4.2757892221908355e-06,
+        "fear": 0.11043082416762853,
+        "happy": 0.10365184315826555,
+        "sad": 0.4461074979518353,
+        "surprise": 0.03327816864922903,
+        "neutral": 99.28657408276642
+      }
+    },
+    {
+      "frame": 77,
+      "timestamp": 2.6068998205640384,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.18978945445269346,
+        "disgust": 6.707016950713296e-05,
+        "fear": 0.3338475711643696,
+        "happy": 0.11241200845688581,
+        "sad": 2.1606767550110817,
+        "surprise": 0.0177085428731516,
+        "neutral": 97.18549847602844
+      }
+    },
+    {
+      "frame": 78,
+      "timestamp": 2.6407556623895454,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0559735319878031,
+        "disgust": 3.912141954866579e-06,
+        "fear": 0.039516947608519946,
+        "happy": 0.03346724169506083,
+        "sad": 0.7384251311972816,
+        "surprise": 0.00775796261989475,
+        "neutral": 99.12485475092261
+      }
+    },
+    {
+      "frame": 79,
+      "timestamp": 2.6746115042150524,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.049578072503209114,
+        "disgust": 6.228946602959695e-06,
+        "fear": 0.078002386726439,
+        "happy": 0.021359184756875038,
+        "sad": 0.6108098663389683,
+        "surprise": 0.007564386032754555,
+        "neutral": 99.23267960548401
+      }
+    },
+    {
+      "frame": 80,
+      "timestamp": 2.7084673460405595,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.09885585168376565,
+        "disgust": 1.043693629299014e-05,
+        "fear": 0.08750128326937556,
+        "happy": 0.0260060653090477,
+        "sad": 1.176655851304531,
+        "surprise": 0.0035529894375940785,
+        "neutral": 98.60742092132568
+      }
+    },
+    {
+      "frame": 81,
+      "timestamp": 2.7423231878660665,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.41782609187066555,
+        "disgust": 4.536472886229603e-05,
+        "fear": 0.24060974828898907,
+        "happy": 0.025234822533093393,
+        "sad": 2.865632064640522,
+        "surprise": 0.0036820045352214947,
+        "neutral": 96.44696712493896
+      }
+    },
+    {
+      "frame": 82,
+      "timestamp": 2.776179029691573,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.032228531199507415,
+        "disgust": 4.506434692075345e-06,
+        "fear": 0.03249623696319759,
+        "happy": 0.03906315250787884,
+        "sad": 0.2930085640400648,
+        "surprise": 0.005408668585005216,
+        "neutral": 99.59779381752014
+      }
+    },
+    {
+      "frame": 83,
+      "timestamp": 2.81003487151708,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.1196258352138102,
+        "disgust": 2.4879577154024446e-05,
+        "fear": 0.20162062719464302,
+        "happy": 0.062468001851812005,
+        "sad": 1.0011851787567139,
+        "surprise": 0.015651546709705144,
+        "neutral": 98.59942197799683
+      }
+    },
+    {
+      "frame": 84,
+      "timestamp": 2.8438907133425873,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.156655244063586,
+        "disgust": 1.2798953719084238e-05,
+        "fear": 0.1037410693243146,
+        "happy": 0.05216087447479367,
+        "sad": 2.387528121471405,
+        "surprise": 0.004976133641321212,
+        "neutral": 97.29492664337158
+      }
+    },
+    {
+      "frame": 85,
+      "timestamp": 2.8777465551680943,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.1119457883760333,
+        "disgust": 5.607884077107883e-05,
+        "fear": 0.5200432613492012,
+        "happy": 0.11806716211140156,
+        "sad": 2.507181838154793,
+        "surprise": 0.03666242118924856,
+        "neutral": 96.70604467391968
+      }
+    },
+    {
+      "frame": 86,
+      "timestamp": 2.9116023969936013,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.08356752223335207,
+        "disgust": 9.366849695879864e-06,
+        "fear": 0.07707173936069012,
+        "happy": 0.008322405483340845,
+        "sad": 0.714117381721735,
+        "surprise": 0.003673346509458497,
+        "neutral": 99.11324381828308
+      }
+    },
+    {
+      "frame": 87,
+      "timestamp": 2.9454582388191084,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.035553149064071476,
+        "disgust": 8.70911787131945e-07,
+        "fear": 0.02139307907782495,
+        "happy": 0.012986105866730213,
+        "sad": 0.47749942168593407,
+        "surprise": 0.0032537824154132977,
+        "neutral": 99.44931268692017
+      }
+    },
+    {
+      "frame": 88,
+      "timestamp": 2.9793140806446154,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.06664216449959066,
+        "disgust": 2.6031539010548785e-05,
+        "fear": 0.12405997415989484,
+        "happy": 0.13361019878746264,
+        "sad": 1.1770515472919671,
+        "surprise": 0.016455327093732482,
+        "neutral": 98.48215570939516
+      }
+    },
+    {
+      "frame": 89,
+      "timestamp": 3.0131699224701225,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.10879430919885635,
+        "disgust": 1.1521160558913834e-05,
+        "fear": 0.13929158449172974,
+        "happy": 0.040076664299704134,
+        "sad": 0.8325781673192978,
+        "surprise": 0.010873777500819415,
+        "neutral": 98.86837601661682
+      }
+    },
+    {
+      "frame": 90,
+      "timestamp": 3.047025764295629,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03275153477005991,
+        "disgust": 2.2789669654719016e-06,
+        "fear": 0.09054155173774937,
+        "happy": 0.013929718783587213,
+        "sad": 0.431991363600926,
+        "surprise": 0.010867239485022934,
+        "neutral": 99.41991574526837
+      }
+    },
+    {
+      "frame": 91,
+      "timestamp": 3.080881606121136,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.05507167661562562,
+        "disgust": 1.714523989448935e-06,
+        "fear": 0.07482059299945831,
+        "happy": 0.005806250555906445,
+        "sad": 0.5221242550760508,
+        "surprise": 0.0013924545783083886,
+        "neutral": 99.34078454971313
+      }
+    },
+    {
+      "frame": 92,
+      "timestamp": 3.114737447946643,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.02365072136851602,
+        "disgust": 1.3830393211248884e-08,
+        "fear": 0.003508021318249744,
+        "happy": 0.0003992420044275823,
+        "sad": 0.07578891105995542,
+        "surprise": 0.0004328311919071211,
+        "neutral": 99.89622234679594
+      }
+    },
+    {
+      "frame": 93,
+      "timestamp": 3.1485932897721502,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03204616268719957,
+        "disgust": 9.360032196551351e-08,
+        "fear": 0.009972444107510543,
+        "happy": 0.0009102160762740103,
+        "sad": 0.2052884671263973,
+        "surprise": 0.0006047765415447752,
+        "neutral": 99.75118039555433
+      }
+    },
+    {
+      "frame": 94,
+      "timestamp": 3.1824491315976573,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.05375766777433455,
+        "disgust": 4.876914871942972e-06,
+        "fear": 0.043122810893692076,
+        "happy": 0.004828266173717566,
+        "sad": 0.4412742331624031,
+        "surprise": 0.0025194016416207887,
+        "neutral": 99.45449829101562
+      }
+    },
+    {
+      "frame": 95,
+      "timestamp": 3.2163049734231643,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.005113171878380701,
+        "disgust": 1.1839961717333819e-06,
+        "fear": 0.0072832260023583326,
+        "happy": 0.1836247269548313,
+        "sad": 0.16538420280869023,
+        "surprise": 0.028094915834325006,
+        "neutral": 99.61050150457034
+      }
+    },
+    {
+      "frame": 96,
+      "timestamp": 3.2501608152486714,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.15598226802690435,
+        "disgust": 1.2249038425355123e-05,
+        "fear": 0.13656615860782018,
+        "happy": 0.010791337906285772,
+        "sad": 0.6423787596749521,
+        "surprise": 0.03814370656963179,
+        "neutral": 99.01612395144248
+      }
+    },
+    {
+      "frame": 97,
+      "timestamp": 3.2840166570741784,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.06525118951685727,
+        "disgust": 3.1807044820197916e-05,
+        "fear": 0.1326548052020371,
+        "happy": 0.019642968254629523,
+        "sad": 0.9394084103405476,
+        "surprise": 0.014286584337241948,
+        "neutral": 98.82872700691223
+      }
+    },
+    {
+      "frame": 98,
+      "timestamp": 3.317872498899685,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.015285081462934613,
+        "disgust": 6.213353032080704e-06,
+        "fear": 0.04584919079206884,
+        "happy": 0.14109419425949454,
+        "sad": 0.661352276802063,
+        "surprise": 0.013285191380418837,
+        "neutral": 99.12312626838684
+      }
+    },
+    {
+      "frame": 99,
+      "timestamp": 3.351728340725192,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.013900701014790684,
+        "disgust": 8.599910117368381e-07,
+        "fear": 0.01530222361907363,
+        "happy": 0.030265969689935446,
+        "sad": 0.3062219824641943,
+        "surprise": 0.008968917245510966,
+        "neutral": 99.62533712387085
+      }
+    },
+    {
+      "frame": 100,
+      "timestamp": 3.385584182550699,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.01721501030260697,
+        "disgust": 9.019240465590883e-07,
+        "fear": 0.02833688340615481,
+        "happy": 0.00863152090460062,
+        "sad": 0.34029807429760695,
+        "surprise": 0.0023143500584410504,
+        "neutral": 99.60320591926575
+      }
+    },
+    {
+      "frame": 101,
+      "timestamp": 3.419440024376206,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.16253074863925576,
+        "disgust": 2.0873896744433296e-05,
+        "fear": 0.06966236396692693,
+        "happy": 0.022385723423212767,
+        "sad": 0.8522851392626762,
+        "surprise": 0.07334125111810863,
+        "neutral": 98.81977438926697
+      }
+    },
+    {
+      "frame": 102,
+      "timestamp": 3.4532958662017132,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.08601062512461097,
+        "disgust": 3.838653002226204e-06,
+        "fear": 0.05698430225904597,
+        "happy": 0.005070752315365848,
+        "sad": 0.5137347456803766,
+        "surprise": 0.015825523075492565,
+        "neutral": 99.32237263455228
+      }
+    },
+    {
+      "frame": 103,
+      "timestamp": 3.4871517080272203,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0073580163027281344,
+        "disgust": 7.538154017329782e-05,
+        "fear": 0.012781260773074524,
+        "happy": 7.224347872993223,
+        "sad": 0.38649351311436375,
+        "surprise": 0.11490297722983224,
+        "neutral": 92.25404216373218
+      }
+    },
+    {
+      "frame": 104,
+      "timestamp": 3.5210075498527273,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0035590252082329243,
+        "disgust": 6.628528836927217e-06,
+        "fear": 0.0029826034733559936,
+        "happy": 4.3922435492277145,
+        "sad": 0.05831759772263467,
+        "surprise": 0.05296551389619708,
+        "neutral": 95.48993110656738
+      }
+    },
+    {
+      "frame": 105,
+      "timestamp": 3.5548633916782344,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0041063039481937,
+        "disgust": 1.0743535343114367e-05,
+        "fear": 0.01230448834828521,
+        "happy": 4.69163451393062,
+        "sad": 0.06903380512849154,
+        "surprise": 0.06934815563872822,
+        "neutral": 95.15356363696618
+      }
+    },
+    {
+      "frame": 106,
+      "timestamp": 3.588719233503741,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.009820157277183484,
+        "disgust": 2.9008318686302713e-05,
+        "fear": 0.041956496079981795,
+        "happy": 13.238757760672836,
+        "sad": 0.1157504019177971,
+        "surprise": 0.056047323463431185,
+        "neutral": 86.53763693122424
+      }
+    },
+    {
+      "frame": 107,
+      "timestamp": 3.622575075329248,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.002125315514995823,
+        "disgust": 3.1838179849643067e-06,
+        "fear": 0.00910844065050557,
+        "happy": 3.7060099892604366,
+        "sad": 0.031095788948926156,
+        "surprise": 0.015955714760505137,
+        "neutral": 96.23569891027225
+      }
+    },
+    {
+      "frame": 108,
+      "timestamp": 3.656430917154755,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.007750712393317372,
+        "disgust": 8.790009786707742e-06,
+        "fear": 0.016740820137783885,
+        "happy": 2.0644411444664,
+        "sad": 0.04724949540104717,
+        "surprise": 0.16637074295431376,
+        "neutral": 97.69744277000427
+      }
+    },
+    {
+      "frame": 109,
+      "timestamp": 3.690286758980262,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.003003903111675754,
+        "disgust": 5.567498817526939e-06,
+        "fear": 0.11035503121092916,
+        "happy": 24.334716796875,
+        "sad": 0.05052026826888323,
+        "surprise": 1.3216444291174412,
+        "neutral": 74.17975664138794
+      }
+    },
+    {
+      "frame": 110,
+      "timestamp": 3.724142600805769,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0077988367694202376,
+        "disgust": 7.037689748560328e-05,
+        "fear": 0.07693245883442217,
+        "happy": 5.113417214954925,
+        "sad": 0.09719466904220993,
+        "surprise": 0.16966560935471114,
+        "neutral": 94.5349213203741
+      }
+    },
+    {
+      "frame": 111,
+      "timestamp": 3.7579984426312762,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0015187419194262475,
+        "disgust": 2.6394820551445264e-06,
+        "fear": 0.0029818842449458316,
+        "happy": 1.9989922642707825,
+        "sad": 0.014795907191000879,
+        "surprise": 0.07343200850300491,
+        "neutral": 97.90827631950378
+      }
+    },
+    {
+      "frame": 112,
+      "timestamp": 3.7918542844567833,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.000819875185698038,
+        "disgust": 9.758326369180281e-08,
+        "fear": 0.00916112694540061,
+        "happy": 3.509499877691269,
+        "sad": 0.019594050536397845,
+        "surprise": 0.03856555558741093,
+        "neutral": 96.4223563671112
+      }
+    },
+    {
+      "frame": 113,
+      "timestamp": 3.8257101262822903,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.000631021558869751,
+        "disgust": 2.3257381852183268e-07,
+        "fear": 0.0017071298424329701,
+        "happy": 2.1978446661141318,
+        "sad": 0.015223914849879732,
+        "surprise": 0.00338887059305582,
+        "neutral": 97.78120504505664
+      }
+    },
+    {
+      "frame": 114,
+      "timestamp": 3.859565968107797,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.009014142415253446,
+        "disgust": 2.0163818703622383e-05,
+        "fear": 0.09884443134069443,
+        "happy": 3.669153153896332,
+        "sad": 0.11055197101086378,
+        "surprise": 0.028421785100363195,
+        "neutral": 96.08399271965027
+      }
+    },
+    {
+      "frame": 115,
+      "timestamp": 3.893421809933304,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.030899290186454677,
+        "disgust": 2.389684539794627e-05,
+        "fear": 0.6263912470807131,
+        "happy": 7.002942353837771,
+        "sad": 0.3887651718798485,
+        "surprise": 0.26283714328254976,
+        "neutral": 91.6881432161502
+      }
+    },
+    {
+      "frame": 116,
+      "timestamp": 3.927277651758811,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.008743880194813633,
+        "disgust": 1.9833516750730914e-06,
+        "fear": 0.14950901422384552,
+        "happy": 7.84644205527807,
+        "sad": 0.16293322747149794,
+        "surprise": 0.4322330982664941,
+        "neutral": 91.40013949872726
+      }
+    },
+    {
+      "frame": 117,
+      "timestamp": 3.961133493584318,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.003126507185605783,
+        "disgust": 1.5049818955482633e-07,
+        "fear": 0.010716250746827617,
+        "happy": 1.4754497394233788,
+        "sad": 0.01803999874234192,
+        "surprise": 0.4912859121731467,
+        "neutral": 98.00137865551584
+      }
+    },
+    {
+      "frame": 118,
+      "timestamp": 3.994989335409825,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.001811618494684808,
+        "disgust": 6.27274454600979e-08,
+        "fear": 0.01465434324927628,
+        "happy": 1.1876602657139301,
+        "sad": 0.031681646942161024,
+        "surprise": 0.08076142403297126,
+        "neutral": 98.68343472480774
+      }
+    },
+    {
+      "frame": 119,
+      "timestamp": 4.028845177235332,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.007559017831226811,
+        "disgust": 9.362512543020785e-06,
+        "fear": 0.28011344838887453,
+        "happy": 7.223893702030182,
+        "sad": 0.0957968644797802,
+        "surprise": 0.17930440371856093,
+        "neutral": 92.2133207321167
+      }
+    },
+    {
+      "frame": 120,
+      "timestamp": 4.062701019060839,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.008063820860115811,
+        "disgust": 1.3049450409141627e-06,
+        "fear": 0.05796452169306576,
+        "happy": 13.611294329166412,
+        "sad": 0.022211925534065813,
+        "surprise": 0.8655434474349022,
+        "neutral": 85.43491959571838
+      }
+    },
+    {
+      "frame": 121,
+      "timestamp": 4.096556860886346,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.008528938633389771,
+        "disgust": 2.8166910581717275e-06,
+        "fear": 0.07291720248758793,
+        "happy": 8.938083052635193,
+        "sad": 0.0632574432529509,
+        "surprise": 0.16988635761663318,
+        "neutral": 90.74732065200806
+      }
+    },
+    {
+      "frame": 122,
+      "timestamp": 4.130412702711853,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03288330044597387,
+        "disgust": 2.2777453523303848e-05,
+        "fear": 0.7684206590056419,
+        "happy": 30.800840258598328,
+        "sad": 0.07202449487522244,
+        "surprise": 2.9798967763781548,
+        "neutral": 65.34591317176819
+      }
+    },
+    {
+      "frame": 123,
+      "timestamp": 4.16426854453736,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0026121224436792545,
+        "disgust": 1.5496729233177575e-06,
+        "fear": 0.2542113419622183,
+        "happy": 26.15785300731659,
+        "sad": 0.014008316793479025,
+        "surprise": 4.692608118057251,
+        "neutral": 68.8787043094635
+      }
+    },
+    {
+      "frame": 124,
+      "timestamp": 4.198124386362867,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.006274419865803793,
+        "disgust": 1.4507562262622287e-06,
+        "fear": 0.06159725598990917,
+        "happy": 14.526037871837616,
+        "sad": 0.031937542371451855,
+        "surprise": 0.2780377632007003,
+        "neutral": 85.09611487388611
+      }
+    },
+    {
+      "frame": 125,
+      "timestamp": 4.231980228188374,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.01111495234285118,
+        "disgust": 2.0127220511208135e-05,
+        "fear": 1.2963195648706478,
+        "happy": 69.78669526735601,
+        "sad": 0.036472968367356855,
+        "surprise": 2.71463939224012,
+        "neutral": 26.15473256650775
+      }
+    },
+    {
+      "frame": 126,
+      "timestamp": 4.265836070013881,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0009097954716708045,
+        "disgust": 7.282407565867288e-07,
+        "fear": 0.08611330995336175,
+        "happy": 13.486325740814209,
+        "sad": 0.010310498328180984,
+        "surprise": 1.7461594194173813,
+        "neutral": 84.67018604278564
+      }
+    },
+    {
+      "frame": 127,
+      "timestamp": 4.299691911839388,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.008891344228146655,
+        "disgust": 3.8597214651430585e-05,
+        "fear": 0.7869178436002545,
+        "happy": 31.81497833907346,
+        "sad": 0.050662271897095074,
+        "surprise": 11.319234081415425,
+        "neutral": 56.019283058557875
+      }
+    },
+    {
+      "frame": 128,
+      "timestamp": 4.333547753664895,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.004991548253881581,
+        "disgust": 8.472470070270358e-06,
+        "fear": 0.1962652661633174,
+        "happy": 22.63830034276243,
+        "sad": 0.017977998544290837,
+        "surprise": 3.10834292520965,
+        "neutral": 74.03410982679011
+      }
+    },
+    {
+      "frame": 129,
+      "timestamp": 4.367403595490402,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.01516525517217815,
+        "disgust": 9.707970605177252e-06,
+        "fear": 0.44364919885993004,
+        "happy": 54.48294281959534,
+        "sad": 0.01490352296968922,
+        "surprise": 7.419248670339584,
+        "neutral": 37.62408494949341
+      }
+    },
+    {
+      "frame": 130,
+      "timestamp": 4.401259437315909,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.001234686169482302,
+        "disgust": 3.4713261154450947e-07,
+        "fear": 0.07592392503283918,
+        "happy": 19.956564903259277,
+        "sad": 0.0026918689400190488,
+        "surprise": 5.617278441786766,
+        "neutral": 74.34630393981934
+      }
+    },
+    {
+      "frame": 131,
+      "timestamp": 4.435115279141416,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0191407700185664,
+        "disgust": 6.397078067266193e-06,
+        "fear": 0.34089505206793547,
+        "happy": 5.700473114848137,
+        "sad": 0.02141455770470202,
+        "surprise": 18.92283409833908,
+        "neutral": 74.99523758888245
+      }
+    },
+    {
+      "frame": 132,
+      "timestamp": 4.468971120966923,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0010678896614990663,
+        "disgust": 1.1553280554466028e-07,
+        "fear": 0.07664365111850202,
+        "happy": 8.027013391256332,
+        "sad": 0.0038199515984160826,
+        "surprise": 13.901916146278381,
+        "neutral": 77.98954248428345
+      }
+    },
+    {
+      "frame": 133,
+      "timestamp": 4.5028269627924296,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0023688911824137904,
+        "disgust": 2.0600092742739662e-07,
+        "fear": 0.01684004964772612,
+        "happy": 1.0976972058415413,
+        "sad": 0.013979891082271934,
+        "surprise": 0.42739580385386944,
+        "neutral": 98.4417200088501
+      }
+    },
+    {
+      "frame": 134,
+      "timestamp": 4.536682804617937,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.005458001358143135,
+        "disgust": 4.292720657232613e-07,
+        "fear": 0.024227763049376044,
+        "happy": 3.3387253188327146,
+        "sad": 0.010390718562999729,
+        "surprise": 7.57251650527218,
+        "neutral": 89.0486829905917
+      }
+    },
+    {
+      "frame": 135,
+      "timestamp": 4.570538646443444,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0013317079951324282,
+        "disgust": 7.225928771028352e-07,
+        "fear": 0.2928932313897334,
+        "happy": 58.22689435161419,
+        "sad": 0.025247759086347032,
+        "surprise": 0.18568503552332097,
+        "neutral": 41.267941442973445
+      }
+    },
+    {
+      "frame": 136,
+      "timestamp": 4.604394488268951,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0016759113350417465,
+        "disgust": 5.705919736698206e-07,
+        "fear": 0.009631555440137163,
+        "happy": 11.928055435419083,
+        "sad": 0.03007983323186636,
+        "surprise": 0.07408397505059838,
+        "neutral": 87.95647621154785
+      }
+    },
+    {
+      "frame": 137,
+      "timestamp": 4.638250330094458,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 6.849948430424975e-05,
+        "disgust": 2.4529003555418927e-09,
+        "fear": 0.0002639033867082365,
+        "happy": 2.3870033703448397,
+        "sad": 0.0026536070198806463,
+        "surprise": 0.015638920945013818,
+        "neutral": 97.5943742748722
+      }
+    },
+    {
+      "frame": 138,
+      "timestamp": 4.672106171919965,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 1.8550325364685705e-05,
+        "disgust": 3.642297834866026e-10,
+        "fear": 0.00021297291823429987,
+        "happy": 5.897752568125725,
+        "sad": 0.002000423592107836,
+        "surprise": 0.10071139549836516,
+        "neutral": 93.99930834770203
+      }
+    },
+    {
+      "frame": 139,
+      "timestamp": 4.705962013745472,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0018659615307115018,
+        "disgust": 3.4910182383773858e-09,
+        "fear": 0.0012393786164466292,
+        "happy": 14.700806140899658,
+        "sad": 0.0128037718241103,
+        "surprise": 1.9427450373768806,
+        "neutral": 83.34054350852966
+      }
+    },
+    {
+      "frame": 140,
+      "timestamp": 4.739817855570979,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03789678965731946,
+        "disgust": 2.0141768621143552e-08,
+        "fear": 0.16159885362007342,
+        "happy": 0.38921816731799647,
+        "sad": 0.13703922393779303,
+        "surprise": 0.02393523752163649,
+        "neutral": 99.2503106147236
+      }
+    },
+    {
+      "frame": 141,
+      "timestamp": 4.773673697396486,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.5838523153215647,
+        "disgust": 7.958214816305986e-10,
+        "fear": 0.03375798696652055,
+        "happy": 0.00014852012100163847,
+        "sad": 0.12064576148986816,
+        "surprise": 0.0004634630386135541,
+        "neutral": 99.26113486289978
+      }
+    },
+    {
+      "frame": 142,
+      "timestamp": 4.807529539221993,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 1.8466961739478216,
+        "disgust": 2.183040510529527e-09,
+        "fear": 0.15466643720739706,
+        "happy": 4.970405326039766e-05,
+        "sad": 0.5455229756547794,
+        "surprise": 7.032588051413486e-05,
+        "neutral": 97.45299204903793
+      }
+    },
+    {
+      "frame": 143,
+      "timestamp": 4.8413853810475,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.1910786607573128,
+        "disgust": 3.119193631118603e-09,
+        "fear": 0.038957726204110754,
+        "happy": 0.011426363152020835,
+        "sad": 0.1673219592390632,
+        "surprise": 0.00508803489851694,
+        "neutral": 99.58612916386897
+      }
+    },
+    {
+      "frame": 144,
+      "timestamp": 4.875241222873007,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.027062234585173428,
+        "disgust": 5.687678193005974e-10,
+        "fear": 0.009436567779630423,
+        "happy": 0.04605601716320962,
+        "sad": 0.05436090286821127,
+        "surprise": 0.004292018638807349,
+        "neutral": 99.85879063606262
+      }
+    },
+    {
+      "frame": 145,
+      "timestamp": 4.909097064698514,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.04005033697467297,
+        "disgust": 5.809837055892331e-08,
+        "fear": 0.02432880864944309,
+        "happy": 0.08152367663569748,
+        "sad": 0.27246270328760147,
+        "surprise": 0.009121440962189808,
+        "neutral": 99.5725154876709
+      }
+    },
+    {
+      "frame": 146,
+      "timestamp": 4.942952906524021,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.08475426002405584,
+        "disgust": 1.7409963748438173e-08,
+        "fear": 0.20554503425955772,
+        "happy": 4.781268164515495,
+        "sad": 0.7261265069246292,
+        "surprise": 0.06439050775952637,
+        "neutral": 94.13791298866272
+      }
+    },
+    {
+      "frame": 147,
+      "timestamp": 4.976808748349528,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.049989670515060425,
+        "disgust": 3.303835816037548e-08,
+        "fear": 0.31346254982054234,
+        "happy": 6.0923077166080475,
+        "sad": 0.6910782773047686,
+        "surprise": 0.11480936082080007,
+        "neutral": 92.7383542060852
+      }
+    },
+    {
+      "frame": 148,
+      "timestamp": 5.010664590175035,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.032936749630607665,
+        "disgust": 1.119923875858575e-08,
+        "fear": 0.02232492115581408,
+        "happy": 4.252799972891808,
+        "sad": 0.4943324252963066,
+        "surprise": 0.00926730062928982,
+        "neutral": 95.18834352493286
+      }
+    },
+    {
+      "frame": 149,
+      "timestamp": 5.0445204320005415,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.04172828048467636,
+        "disgust": 4.11141398704018e-08,
+        "fear": 0.12670881114900112,
+        "happy": 29.975873231887817,
+        "sad": 0.3777389880269766,
+        "surprise": 0.3774617100134492,
+        "neutral": 69.10048723220825
+      }
+    },
+    {
+      "frame": 150,
+      "timestamp": 5.0783762738260485,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.04539581464076017,
+        "disgust": 2.2734349190886954e-08,
+        "fear": 0.1703341172050992,
+        "happy": 2.3181148835283656,
+        "sad": 0.2668365518049536,
+        "surprise": 0.25413638676567235,
+        "neutral": 96.9451788729216
+      }
+    },
+    {
+      "frame": 151,
+      "timestamp": 5.1122321156515556,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.14250639360398054,
+        "disgust": 2.4243637652965333e-08,
+        "fear": 0.4090166185051203,
+        "happy": 0.1789037138223648,
+        "sad": 0.2356334589421749,
+        "surprise": 0.3730348777025938,
+        "neutral": 98.66090416908264
+      }
+    },
+    {
+      "frame": 152,
+      "timestamp": 5.146087957477063,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0011236019417992793,
+        "disgust": 1.9686778249261572e-10,
+        "fear": 0.0030205235816538334,
+        "happy": 0.09853795636445284,
+        "sad": 0.006847194890724495,
+        "surprise": 0.1171721494756639,
+        "neutral": 99.77329969406128
+      }
+    },
+    {
+      "frame": 153,
+      "timestamp": 5.17994379930257,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0032546173315495253,
+        "disgust": 1.1625840047602143e-09,
+        "fear": 0.004142561374465004,
+        "happy": 0.5103379487991333,
+        "sad": 0.014942213601898402,
+        "surprise": 0.1521253609098494,
+        "neutral": 99.31520223617554
+      }
+    },
+    {
+      "frame": 154,
+      "timestamp": 5.213799641128077,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.011520087718963623,
+        "disgust": 5.588002838230466e-08,
+        "fear": 0.005591167791862972,
+        "happy": 10.968267917633057,
+        "sad": 0.010919145279331133,
+        "surprise": 2.4983612820506096,
+        "neutral": 86.50534152984619
+      }
+    },
+    {
+      "frame": 155,
+      "timestamp": 5.247655482953584,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0013173182196624111,
+        "disgust": 1.1711101532974055e-08,
+        "fear": 0.0005737237188441213,
+        "happy": 6.417980045080185,
+        "sad": 0.003938828376703896,
+        "surprise": 0.03163712681271136,
+        "neutral": 93.54455471038818
+      }
+    },
+    {
+      "frame": 156,
+      "timestamp": 5.281511324779091,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.015261098451446742,
+        "disgust": 4.9362366638661115e-06,
+        "fear": 0.07415016298182309,
+        "happy": 3.7041224539279938,
+        "sad": 0.03863490710500628,
+        "surprise": 2.6780251413583755,
+        "neutral": 93.48980188369751
+      }
+    },
+    {
+      "frame": 157,
+      "timestamp": 5.315367166604598,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.014543648285325617,
+        "disgust": 9.37595032723948e-06,
+        "fear": 1.0800858959555626,
+        "happy": 19.542934000492096,
+        "sad": 0.029998092213645577,
+        "surprise": 21.629562973976135,
+        "neutral": 57.70286321640015
+      }
+    },
+    {
+      "frame": 158,
+      "timestamp": 5.349223008430105,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.05754185154535156,
+        "disgust": 0.00010890171163376622,
+        "fear": 0.6152988609315323,
+        "happy": 17.49905884277119,
+        "sad": 0.10592760419591019,
+        "surprise": 3.9121332571347645,
+        "neutral": 77.8099265325157
+      }
+    },
+    {
+      "frame": 159,
+      "timestamp": 5.383078850255612,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.031908751853890825,
+        "disgust": 0.0001336214006705742,
+        "fear": 0.8915982740580007,
+        "happy": 23.829896678322356,
+        "sad": 0.1256302073973541,
+        "surprise": 1.6725876434199598,
+        "neutral": 73.44824513484508
+      }
+    },
+    {
+      "frame": 160,
+      "timestamp": 5.416934692081119,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.02020619867835194,
+        "disgust": 3.879667076489568e-05,
+        "fear": 0.31991866417229176,
+        "happy": 4.469609633088112,
+        "sad": 0.07863155915401876,
+        "surprise": 2.9791975393891335,
+        "neutral": 92.13240146636963
+      }
+    },
+    {
+      "frame": 161,
+      "timestamp": 5.450790533906626,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.001688225448233009,
+        "disgust": 2.0322540418347224e-07,
+        "fear": 0.00950850719450457,
+        "happy": 1.6419689218383384,
+        "sad": 0.00938673021225327,
+        "surprise": 0.12002829013560952,
+        "neutral": 98.21742166384588
+      }
+    },
+    {
+      "frame": 162,
+      "timestamp": 5.484646375732133,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0009513540702282083,
+        "disgust": 1.8935707464921073e-07,
+        "fear": 0.005747574302106868,
+        "happy": 0.47540560404393695,
+        "sad": 0.02409484148218283,
+        "surprise": 0.01019701873544529,
+        "neutral": 99.4836032082798
+      }
+    },
+    {
+      "frame": 163,
+      "timestamp": 5.51850221755764,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0006543442980126058,
+        "disgust": 4.716267785858766e-09,
+        "fear": 0.0012013112996480462,
+        "happy": 0.08561584543545897,
+        "sad": 0.00687666752006538,
+        "surprise": 0.010704842313220896,
+        "neutral": 99.89494682610669
+      }
+    },
+    {
+      "frame": 164,
+      "timestamp": 5.552358059383146,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.007732099038548768,
+        "disgust": 4.660337449280405e-07,
+        "fear": 0.0033512904337840155,
+        "happy": 1.1532622389495373,
+        "sad": 0.05096847307868302,
+        "surprise": 0.02177319402107969,
+        "neutral": 98.76291751861572
+      }
+    },
+    {
+      "frame": 165,
+      "timestamp": 5.586213901208653,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.17011450686243218,
+        "disgust": 1.621658637443052e-06,
+        "fear": 0.10152373602382755,
+        "happy": 0.027266670246670857,
+        "sad": 0.5186776939736423,
+        "surprise": 0.0319728967000408,
+        "neutral": 99.15044302644986
+      }
+    },
+    {
+      "frame": 166,
+      "timestamp": 5.62006974303416,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.1346526165658305,
+        "disgust": 5.778356957057059e-09,
+        "fear": 0.050560702323806425,
+        "happy": 0.0012164722463446425,
+        "sad": 0.7688099511003466,
+        "surprise": 0.00019285640759247828,
+        "neutral": 99.04456728962465
+      }
+    },
+    {
+      "frame": 167,
+      "timestamp": 5.6539255848596675,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.8119771257042885,
+        "disgust": 1.6869380559114688e-06,
+        "fear": 0.1347810961306095,
+        "happy": 0.0015416855603689328,
+        "sad": 1.830151118338108,
+        "surprise": 0.0012127816262363922,
+        "neutral": 97.22033739089966
+      }
+    },
+    {
+      "frame": 168,
+      "timestamp": 5.6877814266851745,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.22031631236918642,
+        "disgust": 1.2410405908523484e-09,
+        "fear": 0.025355878516823263,
+        "happy": 3.754819541496412e-05,
+        "sad": 0.7411986099897987,
+        "surprise": 9.81246005205265e-06,
+        "neutral": 99.01308411437775
+      }
+    },
+    {
+      "frame": 169,
+      "timestamp": 5.7216372685106816,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.17287329537793994,
+        "disgust": 2.361101869574611e-08,
+        "fear": 0.13168958248570561,
+        "happy": 0.0013020314327150118,
+        "sad": 0.7517251651734114,
+        "surprise": 0.0011880324564117473,
+        "neutral": 98.9412248134613
+      }
+    },
+    {
+      "frame": 170,
+      "timestamp": 5.755493110336189,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.23288922832330802,
+        "disgust": 1.3453196758856924e-09,
+        "fear": 0.02740345407057751,
+        "happy": 8.888990159992061e-05,
+        "sad": 0.9618589869867548,
+        "surprise": 1.9980393057148903e-05,
+        "neutral": 98.77774104806674
+      }
+    },
+    {
+      "frame": 171,
+      "timestamp": 5.789348952161696,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.2642052015289664,
+        "disgust": 3.7857356138815135e-09,
+        "fear": 0.030637497548013926,
+        "happy": 0.00011923785905310069,
+        "sad": 0.8264794945716858,
+        "surprise": 1.0539270078879781e-05,
+        "neutral": 98.87855052947998
+      }
+    },
+    {
+      "frame": 172,
+      "timestamp": 5.823204793987203,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03542764381726198,
+        "disgust": 1.2566128574796766e-09,
+        "fear": 0.010479464878501139,
+        "happy": 0.00011319219303746974,
+        "sad": 0.14155908400172496,
+        "surprise": 0.0001633735093554117,
+        "neutral": 99.81225727869614
+      }
+    },
+    {
+      "frame": 173,
+      "timestamp": 5.85706063581271,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.08652654360048473,
+        "disgust": 1.501592183927869e-08,
+        "fear": 0.12484211474657059,
+        "happy": 0.0026981728296959773,
+        "sad": 0.6719925906509161,
+        "surprise": 0.0019747369151446037,
+        "neutral": 99.11196827888489
+      }
+    },
+    {
+      "frame": 174,
+      "timestamp": 5.890916477638217,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.09027392326624234,
+        "disgust": 2.099218285534969e-08,
+        "fear": 0.026072059798624207,
+        "happy": 0.0010688727980319962,
+        "sad": 0.276212876362376,
+        "surprise": 0.0011186893728467354,
+        "neutral": 99.60525629551746
+      }
+    },
+    {
+      "frame": 175,
+      "timestamp": 5.924772319463724,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0978117692284286,
+        "disgust": 1.699856921888454e-08,
+        "fear": 0.05610452499240637,
+        "happy": 0.0027853155188495293,
+        "sad": 0.24473406374454498,
+        "surprise": 0.006176664464874193,
+        "neutral": 99.59238767623901
+      }
+    },
+    {
+      "frame": 176,
+      "timestamp": 5.958628161289231,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.06504984339699149,
+        "disgust": 5.940699321360654e-09,
+        "fear": 0.0895201344974339,
+        "happy": 0.005457792940433137,
+        "sad": 0.22155095357447863,
+        "surprise": 0.03442536399234086,
+        "neutral": 99.58399534225464
+      }
+    },
+    {
+      "frame": 177,
+      "timestamp": 5.992484003114738,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.33112058881670237,
+        "disgust": 2.743576743569065e-06,
+        "fear": 0.7292984053492546,
+        "happy": 0.22867973893880844,
+        "sad": 1.7008312046527863,
+        "surprise": 0.24424523580819368,
+        "neutral": 96.76582217216492
+      }
+    },
+    {
+      "frame": 178,
+      "timestamp": 6.026339844940245,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.03900541632901877,
+        "disgust": 4.105529693987364e-07,
+        "fear": 0.09838549885898829,
+        "happy": 0.0723319360986352,
+        "sad": 0.3453619545325637,
+        "surprise": 0.16735777026042342,
+        "neutral": 99.2775559425354
+      }
+    },
+    {
+      "frame": 179,
+      "timestamp": 6.060195686765752,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0024070121071417816,
+        "disgust": 2.926900388722231e-08,
+        "fear": 0.025115965399891138,
+        "happy": 25.06077289581299,
+        "sad": 0.024562925682403147,
+        "surprise": 8.51329192519188,
+        "neutral": 66.3738489151001
+      }
+    },
+    {
+      "frame": 180,
+      "timestamp": 6.094051528591258,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.007904322410468012,
+        "disgust": 5.312614792529757e-07,
+        "fear": 0.024716078769415617,
+        "happy": 55.1851749420166,
+        "sad": 0.0308002665406093,
+        "surprise": 1.4184569008648396,
+        "neutral": 43.33294332027435
+      }
+    },
+    {
+      "frame": 181,
+      "timestamp": 6.127907370416765,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.012395701174019138,
+        "disgust": 4.622964925996477e-06,
+        "fear": 0.02172907002380028,
+        "happy": 20.347861010091183,
+        "sad": 0.04192149872802958,
+        "surprise": 0.20416416122297512,
+        "neutral": 79.37191970683101
+      }
+    },
+    {
+      "frame": 182,
+      "timestamp": 6.161763212242272,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.015468960385782146,
+        "disgust": 1.1623338007663805e-05,
+        "fear": 0.010359600745620623,
+        "happy": 6.259980425833489,
+        "sad": 0.04608741130176403,
+        "surprise": 0.22083929659213403,
+        "neutral": 93.44725569768283
+      }
+    },
+    {
+      "frame": 183,
+      "timestamp": 6.195619054067779,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0002795948603306897,
+        "disgust": 2.316057484685885e-08,
+        "fear": 0.00019674000668601366,
+        "happy": 5.839410424232483,
+        "sad": 0.006662693340331316,
+        "surprise": 0.03054751141462475,
+        "neutral": 94.12290453910828
+      }
+    },
+    {
+      "frame": 184,
+      "timestamp": 6.229474895893286,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 5.356926705774728e-05,
+        "disgust": 9.292691856616287e-10,
+        "fear": 0.0006642689523387709,
+        "happy": 2.1396924498310623,
+        "sad": 0.0008655318319570035,
+        "surprise": 0.4989151971984145,
+        "neutral": 97.35981194493912
+      }
+    },
+    {
+      "frame": 185,
+      "timestamp": 6.2633307377187935,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0016933193464623189,
+        "disgust": 7.871417764919201e-07,
+        "fear": 0.01145262863297782,
+        "happy": 15.478503136545607,
+        "sad": 0.010489896419554362,
+        "surprise": 0.714706439283874,
+        "neutral": 83.78315471310346
+      }
+    },
+    {
+      "frame": 186,
+      "timestamp": 6.2971865795443005,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.00022300162072497187,
+        "disgust": 1.4534867753823733e-08,
+        "fear": 0.001899991366371978,
+        "happy": 16.20207279920578,
+        "sad": 0.003757439844775945,
+        "surprise": 0.4699676763266325,
+        "neutral": 83.32208395004272
+      }
+    },
+    {
+      "frame": 187,
+      "timestamp": 6.3310424213698075,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0007481171451217961,
+        "disgust": 3.9285030783986485e-08,
+        "fear": 0.004228996840538457,
+        "happy": 11.716050654649734,
+        "sad": 0.005005399361834861,
+        "surprise": 0.2567289862781763,
+        "neutral": 88.01723718643188
+      }
+    },
+    {
+      "frame": 188,
+      "timestamp": 6.364898263195315,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0008037108752177991,
+        "disgust": 9.558980566197597e-09,
+        "fear": 0.0024453905646270105,
+        "happy": 10.98046740773126,
+        "sad": 0.0027201818541196534,
+        "surprise": 0.16833566899735744,
+        "neutral": 88.84522848398855
+      }
+    },
+    {
+      "frame": 189,
+      "timestamp": 6.398754105020822,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.00019890753719664644,
+        "disgust": 2.0479215111918192e-10,
+        "fear": 0.0008697507837496232,
+        "happy": 24.845124781131744,
+        "sad": 0.00024630951429571724,
+        "surprise": 7.678190618753433,
+        "neutral": 67.4753725528717
+      }
+    },
+    {
+      "frame": 190,
+      "timestamp": 6.432609946846329,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0012000356036878657,
+        "disgust": 1.6425133475550524e-08,
+        "fear": 0.006730424502165988,
+        "happy": 5.541376769542694,
+        "sad": 0.0013431277693598531,
+        "surprise": 0.4707952495664358,
+        "neutral": 93.97855997085571
+      }
+    },
+    {
+      "frame": 191,
+      "timestamp": 6.466465788671836,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0008464599481827456,
+        "disgust": 4.024673542849539e-09,
+        "fear": 0.00012915252997494482,
+        "happy": 1.7806102651721396,
+        "sad": 0.00343596241253111,
+        "surprise": 0.02778225045470896,
+        "neutral": 98.1871961466787
+      }
+    },
+    {
+      "frame": 192,
+      "timestamp": 6.500321630497343,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.006276482973894952,
+        "disgust": 1.1772949983840863e-08,
+        "fear": 0.0018226804235848106,
+        "happy": 1.2560182068358783,
+        "sad": 0.012137136214204801,
+        "surprise": 0.02372549929975714,
+        "neutral": 98.70002261996405
+      }
+    },
+    {
+      "frame": 193,
+      "timestamp": 6.53417747232285,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 9.878780247163377e-05,
+        "disgust": 6.879784068825057e-10,
+        "fear": 0.0006313806352409301,
+        "happy": 2.415015920996666,
+        "sad": 0.002492015300958883,
+        "surprise": 0.02592295641079545,
+        "neutral": 97.55584001541138
+      }
+    },
+    {
+      "frame": 194,
+      "timestamp": 6.568033314148357,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 6.176837246130162e-05,
+        "disgust": 7.112895775845951e-10,
+        "fear": 5.360657269193325e-05,
+        "happy": 12.610028684139252,
+        "sad": 0.0002510454805815243,
+        "surprise": 0.10518368799239397,
+        "neutral": 87.28442192077637
+      }
+    },
+    {
+      "frame": 195,
+      "timestamp": 6.601889155973864,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0024155015125870705,
+        "disgust": 8.105650595169323e-08,
+        "fear": 0.006319925159914419,
+        "happy": 8.30460786819458,
+        "sad": 0.011952508793910965,
+        "surprise": 0.13654119102284312,
+        "neutral": 91.5381669998169
+      }
+    },
+    {
+      "frame": 196,
+      "timestamp": 6.63574499779937,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.00039648257370572537,
+        "disgust": 9.13369310739931e-09,
+        "fear": 0.0005707802756660385,
+        "happy": 8.490689843893051,
+        "sad": 0.0018978764273924753,
+        "surprise": 0.01229430636158213,
+        "neutral": 91.49414896965027
+      }
+    },
+    {
+      "frame": 197,
+      "timestamp": 6.669600839624877,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0025795112378546037,
+        "disgust": 1.1618762618681444e-07,
+        "fear": 0.007417908636853099,
+        "happy": 25.39394497871399,
+        "sad": 0.020887514983769506,
+        "surprise": 0.20695135463029146,
+        "neutral": 74.36822056770325
+      }
+    },
+    {
+      "frame": 198,
+      "timestamp": 6.703456681450384,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0035209410270908847,
+        "disgust": 2.737102544614345e-07,
+        "fear": 0.018505520711187273,
+        "happy": 13.215664029121399,
+        "sad": 0.02390593581367284,
+        "surprise": 1.521090790629387,
+        "neutral": 85.21730899810791
+      }
+    },
+    {
+      "frame": 199,
+      "timestamp": 6.737312523275891,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.00648741697659716,
+        "disgust": 3.607466325661335e-07,
+        "fear": 0.030861710547469556,
+        "happy": 8.638674765825272,
+        "sad": 0.04971786984242499,
+        "surprise": 1.0556290857493877,
+        "neutral": 90.21863341331482
+      }
+    },
+    {
+      "frame": 200,
+      "timestamp": 6.771168365101398,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.00025339381863886956,
+        "disgust": 1.7902088774064684e-11,
+        "fear": 0.000474021362606436,
+        "happy": 17.775346338748932,
+        "sad": 1.729261502623558,
+        "surprise": 1.3214319949383935e-05,
+        "neutral": 80.49465417861938
+      }
+    },
+    {
+      "frame": 201,
+      "timestamp": 6.805024206926905,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.3326060250401497,
+        "disgust": 0.0017393742382409982,
+        "fear": 0.3487867536023259,
+        "happy": 48.147282004356384,
+        "sad": 1.409779116511345,
+        "surprise": 0.23713854607194662,
+        "neutral": 49.52267408370972
+      }
+    },
+    {
+      "frame": 202,
+      "timestamp": 6.838880048752412,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.03376663281681435,
+        "disgust": 5.8492398769301734e-05,
+        "fear": 0.9273585484837621,
+        "happy": 96.29513599247551,
+        "sad": 0.10598360726884647,
+        "surprise": 0.024927606894976313,
+        "neutral": 2.612767524288149
+      }
+    },
+    {
+      "frame": 203,
+      "timestamp": 6.8727358905779194,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.013763776223640889,
+        "disgust": 4.364869994333276e-05,
+        "fear": 0.3818160854279995,
+        "happy": 70.17698884010315,
+        "sad": 0.15189115656539798,
+        "surprise": 0.06712923641316593,
+        "neutral": 29.208368062973022
+      }
+    },
+    {
+      "frame": 204,
+      "timestamp": 6.9065917324034265,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.004753915265203059,
+        "disgust": 9.251808204771751e-09,
+        "fear": 8.954717679313378e-05,
+        "happy": 1.1211604548192295,
+        "sad": 0.0185072811408583,
+        "surprise": 7.1471814063876815e-06,
+        "neutral": 98.8554834637334
+      }
+    },
+    {
+      "frame": 205,
+      "timestamp": 6.9404475742289335,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.39593817232180667,
+        "disgust": 0.0008044654830168382,
+        "fear": 0.8784443663623551,
+        "happy": 39.64686034005048,
+        "sad": 2.575545538994404,
+        "surprise": 0.3852674035887363,
+        "neutral": 56.11713863117329
+      }
+    },
+    {
+      "frame": 206,
+      "timestamp": 6.974303416054441,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 3.4145407378673553,
+        "disgust": 0.0016402716937591322,
+        "fear": 4.710664227604866,
+        "happy": 13.82504254579544,
+        "sad": 4.874936491250992,
+        "surprise": 3.72190922498703,
+        "neutral": 69.4512665271759
+      }
+    },
+    {
+      "frame": 207,
+      "timestamp": 7.008159257879948,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 17.60227084159851,
+        "disgust": 0.0013055082490609493,
+        "fear": 14.97671902179718,
+        "happy": 6.632363051176071,
+        "sad": 20.310337841510773,
+        "surprise": 3.719886392354965,
+        "neutral": 36.7571234703064
+      }
+    },
+    {
+      "frame": 208,
+      "timestamp": 7.042015099705455,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 8.064495988428115,
+        "disgust": 0.003158196353934829,
+        "fear": 3.7555974728581276,
+        "happy": 17.18502100527537,
+        "sad": 46.450694972359535,
+        "surprise": 1.1433985516009988,
+        "neutral": 23.39764218302276
+      }
+    },
+    {
+      "frame": 209,
+      "timestamp": 7.075870941530962,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 55.1794707775116,
+        "disgust": 0.00652838425594382,
+        "fear": 1.1444054543972015,
+        "happy": 0.6633560638874769,
+        "sad": 2.978389523923397,
+        "surprise": 0.2812415361404419,
+        "neutral": 39.74660933017731
+      }
+    },
+    {
+      "frame": 210,
+      "timestamp": 7.109726783356469,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 10.865991465210406,
+        "disgust": 0.008207370172274943,
+        "fear": 0.07619599218158378,
+        "happy": 30.338634868778875,
+        "sad": 57.00721484465688,
+        "surprise": 0.07416031881818586,
+        "neutral": 1.6295970457552102
+      }
+    },
+    {
+      "frame": 211,
+      "timestamp": 7.143582625181975,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 32.8382134437561,
+        "disgust": 0.006211436993908137,
+        "fear": 0.026800201158039272,
+        "happy": 12.508566677570343,
+        "sad": 4.349779710173607,
+        "surprise": 0.0006609628599107964,
+        "neutral": 50.26977062225342
+      }
+    },
+    {
+      "frame": 212,
+      "timestamp": 7.177438467007482,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 2.716744691133499,
+        "disgust": 0.00013065752000329667,
+        "fear": 0.0030808292649453506,
+        "happy": 82.54192471504211,
+        "sad": 0.17003787215799093,
+        "surprise": 0.00020822737951675663,
+        "neutral": 14.567869901657104
+      }
+    },
+    {
+      "frame": 213,
+      "timestamp": 7.211294308832989,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 61.21271386298106,
+        "disgust": 0.02575075211571182,
+        "fear": 1.0451442876630173,
+        "happy": 0.1990899448129469,
+        "sad": 33.777220103409306,
+        "surprise": 0.005366049939165257,
+        "neutral": 3.734722433653168
+      }
+    },
+    {
+      "frame": 214,
+      "timestamp": 7.245150150658496,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 4.7763243317604065,
+        "disgust": 0.0004420416644279612,
+        "fear": 1.5642667189240456,
+        "happy": 0.11824506800621748,
+        "sad": 92.76193380355835,
+        "surprise": 0.002800148467940744,
+        "neutral": 0.7759845815598965
+      }
+    },
+    {
+      "frame": 215,
+      "timestamp": 7.279005992484003,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 7.478912174701691,
+        "disgust": 0.01738204446155578,
+        "fear": 1.0195215232670307,
+        "happy": 0.37466008216142654,
+        "sad": 79.36639189720154,
+        "surprise": 0.0012882735973107629,
+        "neutral": 11.741845309734344
+      }
+    },
+    {
+      "frame": 216,
+      "timestamp": 7.31286183430951,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 3.3428761848358888,
+        "disgust": 0.00723977705189822,
+        "fear": 0.5436457511161863,
+        "happy": 1.0751475229683491,
+        "sad": 84.9287825907728,
+        "surprise": 0.0007663632455216763,
+        "neutral": 10.101533222015712
+      }
+    },
+    {
+      "frame": 217,
+      "timestamp": 7.346717676135017,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 3.738569318566878,
+        "disgust": 0.0045941548715586885,
+        "fear": 0.3939748510852367,
+        "happy": 2.04509713769538,
+        "sad": 78.40421667124133,
+        "surprise": 0.00178744696053593,
+        "neutral": 15.411759341464004
+      }
+    },
+    {
+      "frame": 218,
+      "timestamp": 7.380573517960524,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 48.250105768454766,
+        "disgust": 0.020924696166404626,
+        "fear": 3.361173747321814,
+        "happy": 2.537157875258669,
+        "sad": 45.262181194088605,
+        "surprise": 0.004386020896058227,
+        "neutral": 0.5640752820313313
+      }
+    },
+    {
+      "frame": 219,
+      "timestamp": 7.414429359786031,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 6.049809977412224,
+        "disgust": 0.011652916145976633,
+        "fear": 0.6873569451272488,
+        "happy": 0.9564782492816448,
+        "sad": 88.68209719657898,
+        "surprise": 0.0009166786185232922,
+        "neutral": 3.6116868257522583
+      }
+    },
+    {
+      "frame": 220,
+      "timestamp": 7.448285201611538,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 9.802807443999356,
+        "disgust": 0.00826995066385373,
+        "fear": 0.7693723789605642,
+        "happy": 0.2753595958966498,
+        "sad": 87.52061873428599,
+        "surprise": 0.00016573682458014712,
+        "neutral": 1.623398244571895
+      }
+    },
+    {
+      "frame": 221,
+      "timestamp": 7.4821410434370454,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 4.7687272589640175,
+        "disgust": 0.04743885939110722,
+        "fear": 0.5142576367710612,
+        "happy": 1.0125421591128205,
+        "sad": 91.88272904650742,
+        "surprise": 0.0002369895496770797,
+        "neutral": 1.774067909960026
+      }
+    },
+    {
+      "frame": 222,
+      "timestamp": 7.5159968852625525,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 45.214447093871065,
+        "disgust": 0.023461836042401853,
+        "fear": 0.04555764297553259,
+        "happy": 0.5654057359192214,
+        "sad": 45.71813915480013,
+        "surprise": 0.0006296302137920481,
+        "neutral": 8.432360496065646
+      }
+    },
+    {
+      "frame": 223,
+      "timestamp": 7.5498527270880595,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 5.510998473226933,
+        "disgust": 0.00861102722804597,
+        "fear": 0.5030534064354543,
+        "happy": 0.22753837011983216,
+        "sad": 92.31063081685488,
+        "surprise": 0.00021094130154256086,
+        "neutral": 1.438959308055598
+      }
+    },
+    {
+      "frame": 224,
+      "timestamp": 7.583708568913567,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 24.227873980998993,
+        "disgust": 0.0189563914318569,
+        "fear": 0.27213403955101967,
+        "happy": 0.23133642971515656,
+        "sad": 72.98367023468018,
+        "surprise": 0.0003426446255616611,
+        "neutral": 2.2656891494989395
+      }
+    },
+    {
+      "frame": 225,
+      "timestamp": 7.617564410739074,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 84.12485718727112,
+        "disgust": 0.057340681087225676,
+        "fear": 0.23858717177063227,
+        "happy": 0.017703395860735327,
+        "sad": 15.471282601356506,
+        "surprise": 7.141285323086777e-05,
+        "neutral": 0.09016047697514296
+      }
+    },
+    {
+      "frame": 226,
+      "timestamp": 7.651420252564581,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 93.36325526237488,
+        "disgust": 0.010213580389972776,
+        "fear": 0.10598775697872043,
+        "happy": 0.005953013896942139,
+        "sad": 6.476730108261108,
+        "surprise": 1.736524524176275e-05,
+        "neutral": 0.037836103001609445
+      }
+    },
+    {
+      "frame": 227,
+      "timestamp": 7.685276094390087,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 42.38862784044411,
+        "disgust": 0.034893960606840475,
+        "fear": 0.2371368414223979,
+        "happy": 0.5116843939799792,
+        "sad": 56.36613293097819,
+        "surprise": 0.0003460283593498124,
+        "neutral": 0.46117523775395897
+      }
+    },
+    {
+      "frame": 228,
+      "timestamp": 7.719131936215594,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 92.0862307651318,
+        "disgust": 0.037070883316987255,
+        "fear": 0.05056108368730053,
+        "happy": 0.035759854551648144,
+        "sad": 6.996300160443802,
+        "surprise": 0.0005854112502957136,
+        "neutral": 0.7934930748931259
+      }
+    },
+    {
+      "frame": 229,
+      "timestamp": 7.752987778041101,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 73.93825054168701,
+        "disgust": 0.05563967861235142,
+        "fear": 0.07893390138633549,
+        "happy": 0.05546830943785608,
+        "sad": 21.840932965278625,
+        "surprise": 0.0008813466592982877,
+        "neutral": 4.029896482825279
+      }
+    },
+    {
+      "frame": 230,
+      "timestamp": 7.786843619866608,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 64.1960659143964,
+        "disgust": 0.13933172115798123,
+        "fear": 0.14297621944032426,
+        "happy": 0.14998096469676284,
+        "sad": 30.02520382554554,
+        "surprise": 0.0018707310324318578,
+        "neutral": 5.344572609339512
+      }
+    },
+    {
+      "frame": 231,
+      "timestamp": 7.820699461692115,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 45.960915088653564,
+        "disgust": 0.053636578377336264,
+        "fear": 0.06658610654994845,
+        "happy": 0.20925789140164852,
+        "sad": 43.90465021133423,
+        "surprise": 0.0023637900085304864,
+        "neutral": 9.8025843501091
+      }
+    },
+    {
+      "frame": 232,
+      "timestamp": 7.854555303517622,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 74.13028787013437,
+        "disgust": 0.019702595288928416,
+        "fear": 0.038152070009647904,
+        "happy": 0.20266815466664378,
+        "sad": 15.47039562816672,
+        "surprise": 0.0018034508353758538,
+        "neutral": 10.13698010003804
+      }
+    },
+    {
+      "frame": 233,
+      "timestamp": 7.888411145343129,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 47.52069711685181,
+        "disgust": 0.05382176605053246,
+        "fear": 0.4967996384948492,
+        "happy": 0.599751016125083,
+        "sad": 40.5124306678772,
+        "surprise": 0.006674301403108984,
+        "neutral": 10.809826105833054
+      }
+    },
+    {
+      "frame": 234,
+      "timestamp": 7.922266987168636,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 23.626600205898285,
+        "disgust": 0.04064363020006567,
+        "fear": 0.09182526264339685,
+        "happy": 0.27197692543268204,
+        "sad": 28.603380918502808,
+        "surprise": 0.00599658778810408,
+        "neutral": 47.35957980155945
+      }
+    },
+    {
+      "frame": 235,
+      "timestamp": 7.956122828994143,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 13.703788816928864,
+        "disgust": 0.3568812273442745,
+        "fear": 0.2878099447116256,
+        "happy": 3.3910319209098816,
+        "sad": 50.034910440444946,
+        "surprise": 0.0117658702947665,
+        "neutral": 32.213813066482544
+      }
+    },
+    {
+      "frame": 236,
+      "timestamp": 7.98997867081965,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 6.571315228939056,
+        "disgust": 0.08037267834879458,
+        "fear": 5.1486290991306305,
+        "happy": 27.192920446395874,
+        "sad": 56.99012875556946,
+        "surprise": 0.011860273662023246,
+        "neutral": 4.004780575633049
+      }
+    },
+    {
+      "frame": 237,
+      "timestamp": 8.023834512645157,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 11.021863669157028,
+        "disgust": 0.10336614213883877,
+        "fear": 0.9512819349765778,
+        "happy": 2.1019963547587395,
+        "sad": 62.16423511505127,
+        "surprise": 0.01033351436490193,
+        "neutral": 23.646923899650574
+      }
+    },
+    {
+      "frame": 238,
+      "timestamp": 8.057690354470664,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 57.725995779037476,
+        "disgust": 0.28851479291915894,
+        "fear": 1.6068654134869576,
+        "happy": 4.417838156223297,
+        "sad": 22.897492349147797,
+        "surprise": 0.07123610703274608,
+        "neutral": 12.99206167459488
+      }
+    },
+    {
+      "frame": 239,
+      "timestamp": 8.091546196296171,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 2.6745563372969627,
+        "disgust": 0.13264684239402413,
+        "fear": 0.2704357262700796,
+        "happy": 3.546694666147232,
+        "sad": 17.48238354921341,
+        "surprise": 0.10717428522184491,
+        "neutral": 75.7861077785492
+      }
+    },
+    {
+      "frame": 240,
+      "timestamp": 8.125402038121678,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 1.357145980000496,
+        "disgust": 0.014128616021480411,
+        "fear": 0.08796654874458909,
+        "happy": 1.2141178362071514,
+        "sad": 17.659036815166473,
+        "surprise": 0.021673846640624106,
+        "neutral": 79.64593172073364
+      }
+    },
+    {
+      "frame": 241,
+      "timestamp": 8.159257879947186,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 20.84125131368637,
+        "disgust": 0.10178313823416829,
+        "fear": 0.13009537942707539,
+        "happy": 0.7353291381150484,
+        "sad": 43.77043843269348,
+        "surprise": 0.023863856040406972,
+        "neutral": 34.39723253250122
+      }
+    },
+    {
+      "frame": 242,
+      "timestamp": 8.193113721772692,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 25.956109166145325,
+        "disgust": 0.2626163884997368,
+        "fear": 0.20832191221415997,
+        "happy": 1.9418276846408844,
+        "sad": 43.1353896856308,
+        "surprise": 0.06424521561712027,
+        "neutral": 28.431493043899536
+      }
+    },
+    {
+      "frame": 243,
+      "timestamp": 8.2269695635982,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 4.328131675720215,
+        "disgust": 0.07382775656878948,
+        "fear": 0.036397494841367006,
+        "happy": 0.520914513617754,
+        "sad": 24.243439733982086,
+        "surprise": 0.046290308819152415,
+        "neutral": 70.7509994506836
+      }
+    },
+    {
+      "frame": 244,
+      "timestamp": 8.260825405423706,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 8.993143170254609,
+        "disgust": 0.14327589267800958,
+        "fear": 0.29596585117618457,
+        "happy": 0.23123966958250636,
+        "sad": 45.271032484892906,
+        "surprise": 0.019940273535768514,
+        "neutral": 45.045408015895845
+      }
+    },
+    {
+      "frame": 245,
+      "timestamp": 8.294681247249214,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 1.4629834331572056,
+        "disgust": 0.04542662645690143,
+        "fear": 0.11734087020158768,
+        "happy": 0.6630837451666594,
+        "sad": 21.956944465637207,
+        "surprise": 0.03132644051220268,
+        "neutral": 75.72289705276489
+      }
+    },
+    {
+      "frame": 246,
+      "timestamp": 8.32853708907472,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 7.513079792261124,
+        "disgust": 0.048289154074154794,
+        "fear": 0.365230324678123,
+        "happy": 0.4115148913115263,
+        "sad": 27.2934228181839,
+        "surprise": 0.08795681642368436,
+        "neutral": 64.28050994873047
+      }
+    },
+    {
+      "frame": 247,
+      "timestamp": 8.362392930900228,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 4.611948132514954,
+        "disgust": 0.02628216170705855,
+        "fear": 0.15335673233494163,
+        "happy": 0.06432470981962979,
+        "sad": 27.750250697135925,
+        "surprise": 0.004487334445002489,
+        "neutral": 67.38935112953186
+      }
+    },
+    {
+      "frame": 248,
+      "timestamp": 8.396248772725734,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 12.237713470322696,
+        "disgust": 0.21757114578462516,
+        "fear": 2.3692681934993383,
+        "happy": 0.3988909307206232,
+        "sad": 58.14468611149109,
+        "surprise": 0.010755289172137628,
+        "neutral": 26.62111679441433
+      }
+    },
+    {
+      "frame": 249,
+      "timestamp": 8.430104614551242,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 9.848381578922272,
+        "disgust": 0.02623466425575316,
+        "fear": 0.44751986861228943,
+        "happy": 0.10459753684699535,
+        "sad": 36.49228513240814,
+        "surprise": 0.010168000153498724,
+        "neutral": 53.07081341743469
+      }
+    },
+    {
+      "frame": 250,
+      "timestamp": 8.463960456376748,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 10.064275562763214,
+        "disgust": 0.006577888416359201,
+        "fear": 0.38357055746018887,
+        "happy": 0.2759793773293495,
+        "sad": 70.78357934951782,
+        "surprise": 0.0032883122912608087,
+        "neutral": 18.48272532224655
+      }
+    },
+    {
+      "frame": 251,
+      "timestamp": 8.497816298202254,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 12.686102092266083,
+        "disgust": 0.010315058170817792,
+        "fear": 0.23538100067526102,
+        "happy": 0.5715142469853163,
+        "sad": 63.439393043518066,
+        "surprise": 0.006482913886429742,
+        "neutral": 23.050813376903534
+      }
+    },
+    {
+      "frame": 252,
+      "timestamp": 8.531672140027762,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 24.895523488521576,
+        "disgust": 0.00437122507719323,
+        "fear": 0.09360439144074917,
+        "happy": 0.0181197450729087,
+        "sad": 19.794107973575592,
+        "surprise": 0.0032711748644942418,
+        "neutral": 55.191004276275635
+      }
+    },
+    {
+      "frame": 253,
+      "timestamp": 8.565527981853268,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 7.993724942207336,
+        "disgust": 0.006701222446281463,
+        "fear": 0.035352405393496156,
+        "happy": 0.01956462365342304,
+        "sad": 22.088609635829926,
+        "surprise": 0.004423221980687231,
+        "neutral": 69.85162496566772
+      }
+    },
+    {
+      "frame": 254,
+      "timestamp": 8.599383823678776,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 7.700720429420471,
+        "disgust": 0.012031836376991123,
+        "fear": 0.5544150713831186,
+        "happy": 0.09431444923393428,
+        "sad": 33.70301127433777,
+        "surprise": 0.009899043652694672,
+        "neutral": 57.92560577392578
+      }
+    },
+    {
+      "frame": 255,
+      "timestamp": 8.633239665504282,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 14.430779218673706,
+        "disgust": 0.011165683827130124,
+        "fear": 0.41474131867289543,
+        "happy": 0.07619855459779501,
+        "sad": 39.8186057806015,
+        "surprise": 0.005034101923229173,
+        "neutral": 45.24347484111786
+      }
+    },
+    {
+      "frame": 256,
+      "timestamp": 8.66709550732979,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 6.342883408069611,
+        "disgust": 0.0006925839443283621,
+        "fear": 0.03429168718867004,
+        "happy": 0.025001403992064297,
+        "sad": 10.644916445016861,
+        "surprise": 0.010271100472891703,
+        "neutral": 82.94194340705872
+      }
+    },
+    {
+      "frame": 257,
+      "timestamp": 8.700951349155297,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 5.059554800391197,
+        "disgust": 0.012809118197765201,
+        "fear": 6.4166150987148285,
+        "happy": 4.451168701052666,
+        "sad": 72.4179208278656,
+        "surprise": 0.027075852267444134,
+        "neutral": 11.614856868982315
+      }
+    },
+    {
+      "frame": 258,
+      "timestamp": 8.734807190980804,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 15.641287901478284,
+        "disgust": 0.06962353196545136,
+        "fear": 9.785739170654963,
+        "happy": 0.21831308395791554,
+        "sad": 71.83646987893998,
+        "surprise": 0.0031325851571610665,
+        "neutral": 2.445427101577944
+      }
+    },
+    {
+      "frame": 259,
+      "timestamp": 8.76866303280631,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 5.828115021811125,
+        "disgust": 0.005809192260655938,
+        "fear": 11.205405151199681,
+        "happy": 0.2062637345848996,
+        "sad": 80.37546510988889,
+        "surprise": 0.0025314448686899215,
+        "neutral": 2.376405238937707
+      }
+    },
+    {
+      "frame": 260,
+      "timestamp": 8.802518874631819,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 1.1272774077951908,
+        "disgust": 0.0018000111595029011,
+        "fear": 18.53545308113098,
+        "happy": 0.2508418634533882,
+        "sad": 78.88864278793335,
+        "surprise": 0.003941887553082779,
+        "neutral": 1.192043162882328
+      }
+    },
+    {
+      "frame": 261,
+      "timestamp": 8.836374716457325,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 1.6514561192069124,
+        "disgust": 0.0012674286909370555,
+        "fear": 5.468529788764107,
+        "happy": 0.2791066587556397,
+        "sad": 85.42317065138641,
+        "surprise": 0.004428644652066992,
+        "neutral": 7.172041813852895
+      }
+    },
+    {
+      "frame": 262,
+      "timestamp": 8.870230558282833,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 0.43948472303061026,
+        "disgust": 0.00015096879669171455,
+        "fear": 2.2370736516757996,
+        "happy": 1.0169392126464374,
+        "sad": 80.13704896790081,
+        "surprise": 0.009990741686809312,
+        "neutral": 16.15931339021405
+      }
+    },
+    {
+      "frame": 263,
+      "timestamp": 8.904086400108339,
+      "dominant_emotion": "sad",
+      "emotions": {
+        "angry": 0.2807746175676584,
+        "disgust": 0.0008491755579598248,
+        "fear": 1.2835719622671604,
+        "happy": 2.258732356131077,
+        "sad": 62.63133883476257,
+        "surprise": 0.00734865534468554,
+        "neutral": 33.537378907203674
+      }
+    },
+    {
+      "frame": 264,
+      "timestamp": 8.937942241933847,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.03762612759601325,
+        "disgust": 0.00010166899073738023,
+        "fear": 0.7866403087973595,
+        "happy": 93.1680679321289,
+        "sad": 5.413889512419701,
+        "surprise": 0.010294977982994169,
+        "neutral": 0.583380414173007
+      }
+    },
+    {
+      "frame": 265,
+      "timestamp": 8.971798083759353,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.009307169620942055,
+        "disgust": 0.0005608767637706835,
+        "fear": 0.3054785673518261,
+        "happy": 90.66313989915132,
+        "sad": 5.82710760260911,
+        "surprise": 0.002471209085257503,
+        "neutral": 3.1919390042947535
+      }
+    },
+    {
+      "frame": 266,
+      "timestamp": 9.005653925584859,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 74.16400909423828,
+        "disgust": 0.09924519108608365,
+        "fear": 4.925084114074707,
+        "happy": 9.47025790810585,
+        "sad": 8.596396446228027,
+        "surprise": 0.1183092244900763,
+        "neutral": 2.6266969740390778
+      }
+    },
+    {
+      "frame": 267,
+      "timestamp": 9.039509767410367,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.11296330485492945,
+        "disgust": 0.00012380553471302846,
+        "fear": 0.25227838195860386,
+        "happy": 92.30459928512573,
+        "sad": 6.110347434878349,
+        "surprise": 0.006113658309914172,
+        "neutral": 1.2135756202042103
+      }
+    },
+    {
+      "frame": 268,
+      "timestamp": 9.073365609235873,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.1742261216514481,
+        "disgust": 0.0011598934870696936,
+        "fear": 1.0611096098190314,
+        "happy": 86.62494937330183,
+        "sad": 10.588165258655861,
+        "surprise": 0.020274144234177872,
+        "neutral": 1.530118750340864
+      }
+    },
+    {
+      "frame": 269,
+      "timestamp": 9.107221451061381,
+      "dominant_emotion": "angry",
+      "emotions": {
+        "angry": 70.07034660224278,
+        "disgust": 0.0009381049703363666,
+        "fear": 0.04196367144710379,
+        "happy": 26.696753704160894,
+        "sad": 0.7035680022618773,
+        "surprise": 0.014969280493508935,
+        "neutral": 2.4714713137115614
+      }
+    },
+    {
+      "frame": 270,
+      "timestamp": 9.141077292886887,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.6733301095664501,
+        "disgust": 0.00019155465906806057,
+        "fear": 0.3968276083469391,
+        "happy": 96.42534852027893,
+        "sad": 0.23275944404304028,
+        "surprise": 0.0009586085070623085,
+        "neutral": 2.270584926009178
+      }
+    },
+    {
+      "frame": 271,
+      "timestamp": 9.174933134712395,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 1.2803992256522179,
+        "disgust": 0.00010860535439860541,
+        "fear": 0.03964916686527431,
+        "happy": 97.88620471954346,
+        "sad": 0.23399244528263807,
+        "surprise": 0.0009460552973905578,
+        "neutral": 0.5587039515376091
+      }
+    },
+    {
+      "frame": 272,
+      "timestamp": 9.208788976537901,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 1.2688697315752506,
+        "disgust": 0.0020012690583826043,
+        "fear": 0.7447625044733286,
+        "happy": 68.4619128704071,
+        "sad": 25.01068115234375,
+        "surprise": 0.03944210475310683,
+        "neutral": 4.472333192825317
+      }
+    },
+    {
+      "frame": 273,
+      "timestamp": 9.24264481836341,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.02620084269437939,
+        "disgust": 0.000378125810129859,
+        "fear": 6.809049099683762,
+        "happy": 58.812469244003296,
+        "sad": 12.24333718419075,
+        "surprise": 0.047848475514911115,
+        "neutral": 22.0607191324234
+      }
+    },
+    {
+      "frame": 274,
+      "timestamp": 9.276500660188916,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.001113197115914305,
+        "disgust": 5.9370904623102985e-06,
+        "fear": 0.015306527532746793,
+        "happy": 99.39491149156758,
+        "sad": 0.17021662638882556,
+        "surprise": 0.001806859216607632,
+        "neutral": 0.416639378913604
+      }
+    },
+    {
+      "frame": 275,
+      "timestamp": 9.310356502014423,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 3.910416239705228e-05,
+        "disgust": 3.7156441812236096e-08,
+        "fear": 0.00030397757200262276,
+        "happy": 99.94774460792542,
+        "sad": 0.00572693461435847,
+        "surprise": 0.00029866293971281266,
+        "neutral": 0.045882814447395504
+      }
+    },
+    {
+      "frame": 276,
+      "timestamp": 9.34421234383993,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.004420050227650041,
+        "disgust": 4.890171950624228e-06,
+        "fear": 0.005065360652291064,
+        "happy": 99.56330662211101,
+        "sad": 0.10198703915407786,
+        "surprise": 0.0017707914302253136,
+        "neutral": 0.3234399329868039
+      }
+    },
+    {
+      "frame": 277,
+      "timestamp": 9.378068185665438,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0021887394604004464,
+        "disgust": 6.946628279145864e-06,
+        "fear": 0.002923181439789221,
+        "happy": 99.82784984443782,
+        "sad": 0.08640125026866796,
+        "surprise": 0.0002650399981024044,
+        "neutral": 0.08036779266509922
+      }
+    },
+    {
+      "frame": 278,
+      "timestamp": 9.411924027490944,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0017692678738967516,
+        "disgust": 9.909285836329218e-06,
+        "fear": 0.0045908956963103265,
+        "happy": 99.66128468513489,
+        "sad": 0.014605915930587798,
+        "surprise": 0.0017765789380064234,
+        "neutral": 0.3159651765599847
+      }
+    },
+    {
+      "frame": 279,
+      "timestamp": 9.445779869316452,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.008428686626195855,
+        "disgust": 1.5521345135045407e-05,
+        "fear": 0.00481481139608466,
+        "happy": 99.56818220425738,
+        "sad": 0.03317182615678466,
+        "surprise": 0.003021624250345819,
+        "neutral": 0.3823693138283082
+      }
+    },
+    {
+      "frame": 280,
+      "timestamp": 9.479635711141958,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.006255128037024471,
+        "disgust": 7.241212506014656e-05,
+        "fear": 0.015779486633732118,
+        "happy": 99.77105258530692,
+        "sad": 0.06618767323532243,
+        "surprise": 0.0010104279374167212,
+        "neutral": 0.1396406059497956
+      }
+    },
+    {
+      "frame": 281,
+      "timestamp": 9.513491552967464,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 1.9495505378186062,
+        "disgust": 0.0011615466498858563,
+        "fear": 0.019457961615995424,
+        "happy": 50.40854210751747,
+        "sad": 9.021110502349078,
+        "surprise": 0.04210224804553413,
+        "neutral": 38.55807619594619
+      }
+    },
+    {
+      "frame": 282,
+      "timestamp": 9.547347394792972,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.05516778986107288,
+        "disgust": 7.780624077733555e-05,
+        "fear": 0.0022011238693318844,
+        "happy": 95.8862299783504,
+        "sad": 0.4035694540076797,
+        "surprise": 0.004800242667604295,
+        "neutral": 3.6479563144393343
+      }
+    },
+    {
+      "frame": 283,
+      "timestamp": 9.581203236618478,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.002872474397008773,
+        "disgust": 1.1021635160091137e-06,
+        "fear": 0.00035178234156774124,
+        "happy": 99.78304505348206,
+        "sad": 0.04247019824106246,
+        "surprise": 0.0015246927432599477,
+        "neutral": 0.16973601887002587
+      }
+    },
+    {
+      "frame": 284,
+      "timestamp": 9.615059078443986,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.09740867535583675,
+        "disgust": 6.035812702975818e-05,
+        "fear": 0.0014973560610087588,
+        "happy": 82.93871879577637,
+        "sad": 0.6430358160287142,
+        "surprise": 0.007422640192089602,
+        "neutral": 16.311852633953094
+      }
+    },
+    {
+      "frame": 285,
+      "timestamp": 9.648914920269492,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.004301591252442449,
+        "disgust": 1.0020458240944663e-06,
+        "fear": 3.617121251409117e-05,
+        "happy": 99.51037168502808,
+        "sad": 0.01825077924877405,
+        "surprise": 0.0010228151950286701,
+        "neutral": 0.46601644717156887
+      }
+    },
+    {
+      "frame": 286,
+      "timestamp": 9.682770762095,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.00018238234815726173,
+        "disgust": 1.009461736423134e-07,
+        "fear": 2.5114471213782963e-05,
+        "happy": 99.6982753276825,
+        "sad": 0.0030130120649118908,
+        "surprise": 0.0008353812518180348,
+        "neutral": 0.29767227824777365
+      }
+    },
+    {
+      "frame": 287,
+      "timestamp": 9.716626603920506,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.00306895162998774,
+        "disgust": 1.0440251686520395e-06,
+        "fear": 0.00026063954388750633,
+        "happy": 99.52626222685126,
+        "sad": 0.013753287387472378,
+        "surprise": 0.0027664021787112384,
+        "neutral": 0.45389226460662657
+      }
+    },
+    {
+      "frame": 288,
+      "timestamp": 9.750482445746014,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.001407831132382853,
+        "disgust": 3.5195253378361713e-07,
+        "fear": 0.00030157389119267464,
+        "happy": 99.78255033493042,
+        "sad": 0.002070957089017611,
+        "surprise": 0.014250846288632601,
+        "neutral": 0.199417257681489
+      }
+    },
+    {
+      "frame": 289,
+      "timestamp": 9.78433828757152,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.00020527754713839386,
+        "disgust": 6.725012907660144e-09,
+        "fear": 4.8520167439392026e-06,
+        "happy": 99.70816969871521,
+        "sad": 0.002163842691516038,
+        "surprise": 0.0014290101717051584,
+        "neutral": 0.2880264539271593
+      }
+    },
+    {
+      "frame": 290,
+      "timestamp": 9.818194129397028,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 6.745108626914882e-05,
+        "disgust": 1.5064621364189844e-08,
+        "fear": 9.466909327014273e-06,
+        "happy": 99.89457727735314,
+        "sad": 0.0015295750922773854,
+        "surprise": 0.00026863023303130655,
+        "neutral": 0.10354214976225498
+      }
+    },
+    {
+      "frame": 291,
+      "timestamp": 9.852049971222534,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.006482051685452461,
+        "disgust": 2.0712574766434955e-06,
+        "fear": 0.000192395418707747,
+        "happy": 97.72292375564575,
+        "sad": 0.07559212390333414,
+        "surprise": 0.0024121358364936896,
+        "neutral": 2.1924003958702087
+      }
+    },
+    {
+      "frame": 292,
+      "timestamp": 9.885905813048042,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.002471654624969233,
+        "disgust": 1.6978482619833812e-06,
+        "fear": 0.00017578906863491284,
+        "happy": 98.66547584533691,
+        "sad": 0.06434121751226485,
+        "surprise": 0.001507584602222778,
+        "neutral": 1.2660255655646324
+      }
+    },
+    {
+      "frame": 293,
+      "timestamp": 9.919761654873549,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0027514084470715754,
+        "disgust": 5.473560597945622e-07,
+        "fear": 9.901901329550133e-05,
+        "happy": 94.64505282908993,
+        "sad": 0.027975139012941064,
+        "surprise": 0.004653376804493475,
+        "neutral": 5.319469366638026
+      }
+    },
+    {
+      "frame": 294,
+      "timestamp": 9.953617496699056,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.022621506864155757,
+        "disgust": 4.68382077243154e-06,
+        "fear": 0.0004080384283202758,
+        "happy": 90.12917397866559,
+        "sad": 0.30564936890907657,
+        "surprise": 0.0007540544185436186,
+        "neutral": 9.54138746364266
+      }
+    },
+    {
+      "frame": 295,
+      "timestamp": 9.987473338524563,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0015885061657172628,
+        "disgust": 7.357708886601699e-08,
+        "fear": 4.651949723211146e-05,
+        "happy": 99.2970883846283,
+        "sad": 0.011624492617556825,
+        "surprise": 0.002139849129889626,
+        "neutral": 0.6875140592455864
+      }
+    },
+    {
+      "frame": 296,
+      "timestamp": 10.02132918035007,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.00015168444633673062,
+        "disgust": 2.042742641705786e-07,
+        "fear": 0.0014650707271357533,
+        "happy": 97.51852750778198,
+        "sad": 0.12664279201999307,
+        "surprise": 0.0007289322184078628,
+        "neutral": 2.3524871096014977
+      }
+    },
+    {
+      "frame": 297,
+      "timestamp": 10.055185022175577,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.006692801252938807,
+        "disgust": 1.66071671969803e-06,
+        "fear": 0.009863295417744666,
+        "happy": 15.981483459472656,
+        "sad": 1.6796434298157692,
+        "surprise": 0.0010169137567572761,
+        "neutral": 82.321298122406
+      }
+    },
+    {
+      "frame": 298,
+      "timestamp": 10.089040864001083,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 1.0603348954418834e-05,
+        "disgust": 2.3336087836417496e-10,
+        "fear": 2.3528180292942125e-06,
+        "happy": 99.82070922851562,
+        "sad": 0.0014504204045806546,
+        "surprise": 0.00017078275504900375,
+        "neutral": 0.17766323871910572
+      }
+    },
+    {
+      "frame": 299,
+      "timestamp": 10.12289670582659,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.00761953997425735,
+        "disgust": 1.5344671311368074e-06,
+        "fear": 0.00126001668832032,
+        "happy": 93.60619187355042,
+        "sad": 0.570911867544055,
+        "surprise": 0.001964209513971582,
+        "neutral": 5.812046304345131
+      }
+    },
+    {
+      "frame": 300,
+      "timestamp": 10.156752547652097,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0697236624546349,
+        "disgust": 1.8284319480699196e-05,
+        "fear": 0.021754115005023777,
+        "happy": 70.80797553062439,
+        "sad": 3.785223886370659,
+        "surprise": 0.0026071760657941923,
+        "neutral": 25.312700867652893
+      }
+    },
+    {
+      "frame": 301,
+      "timestamp": 10.190608389477605,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0003003565276996282,
+        "disgust": 8.916483361320954e-09,
+        "fear": 0.0005805579694856052,
+        "happy": 98.72672550241504,
+        "sad": 0.027039602147913108,
+        "surprise": 0.0027802621682051372,
+        "neutral": 1.242578662489573
+      }
+    },
+    {
+      "frame": 302,
+      "timestamp": 10.224464231303111,
+      "dominant_emotion": "neutral",
+      "emotions": {
+        "angry": 0.0015847740577189622,
+        "disgust": 6.143440789222983e-07,
+        "fear": 0.04493302817057241,
+        "happy": 15.706419390822612,
+        "sad": 4.900486686854761,
+        "surprise": 0.0002576907644543298,
+        "neutral": 79.34631582178568
+      }
+    },
+    {
+      "frame": 303,
+      "timestamp": 10.258320073128619,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0018017017282545567,
+        "disgust": 4.50612969160602e-07,
+        "fear": 0.007466429815394804,
+        "happy": 92.56160855293274,
+        "sad": 0.3797778859734535,
+        "surprise": 0.0044197448005434126,
+        "neutral": 7.044923305511475
+      }
+    },
+    {
+      "frame": 304,
+      "timestamp": 10.292175914954125,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.000742385964258574,
+        "disgust": 6.992000034511392e-09,
+        "fear": 0.00013655719612870598,
+        "happy": 92.78609156608582,
+        "sad": 0.056870002299547195,
+        "surprise": 0.002740656964306254,
+        "neutral": 7.153421640396118
+      }
+    },
+    {
+      "frame": 305,
+      "timestamp": 10.326031756779633,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 3.589202606235631e-05,
+        "disgust": 5.603474281801191e-10,
+        "fear": 0.00011694153272401309,
+        "happy": 99.588143825531,
+        "sad": 0.0018479173377272673,
+        "surprise": 0.005215942655922845,
+        "neutral": 0.4046395421028137
+      }
+    },
+    {
+      "frame": 306,
+      "timestamp": 10.35988759860514,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0031869827661122167,
+        "disgust": 1.2920307261469993e-08,
+        "fear": 0.001285738184617128,
+        "happy": 97.52343878289692,
+        "sad": 0.023672476483079134,
+        "surprise": 0.01253094016758741,
+        "neutral": 2.4358883089356604
+      }
+    },
+    {
+      "frame": 307,
+      "timestamp": 10.393743440430647,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 8.352693470214945e-06,
+        "disgust": 6.954724122987255e-10,
+        "fear": 0.00010933554221992381,
+        "happy": 99.72789883613586,
+        "sad": 0.0029711425668210723,
+        "surprise": 0.0024201102860388346,
+        "neutral": 0.26659287977963686
+      }
+    },
+    {
+      "frame": 308,
+      "timestamp": 10.427599282256153,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 1.1964038295968943e-05,
+        "disgust": 6.867443221667603e-11,
+        "fear": 3.081042236243942e-05,
+        "happy": 99.81255530193778,
+        "sad": 0.0006375802438783093,
+        "surprise": 0.001999884562851034,
+        "neutral": 0.18475953193810774
+      }
+    },
+    {
+      "frame": 309,
+      "timestamp": 10.461455124081661,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 3.448022596330702e-05,
+        "disgust": 2.8975506022321795e-09,
+        "fear": 0.00013213864349381765,
+        "happy": 99.74150657653809,
+        "sad": 0.010274748638039455,
+        "surprise": 0.00046806403588561807,
+        "neutral": 0.24758568033576012
+      }
+    },
+    {
+      "frame": 310,
+      "timestamp": 10.495310965907167,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 8.181446153359038e-05,
+        "disgust": 1.7106085340721304e-09,
+        "fear": 8.213671252103888e-05,
+        "happy": 98.5440553970271,
+        "sad": 0.020829667182455398,
+        "surprise": 0.0011138652134863685,
+        "neutral": 1.4338307236038776
+      }
+    },
+    {
+      "frame": 311,
+      "timestamp": 10.529166807732675,
+      "dominant_emotion": "happy",
+      "emotions": {
+        "angry": 0.0001318421027463046,
+        "disgust": 5.4646578928618794e-09,
+        "fear": 0.00018791655520544737,
+        "happy": 98.56539368629456,
+        "sad": 0.010262469731969759,
+        "surprise": 0.008626443741377443,
+        "neutral": 1.4153952710330486
+      }
+    }
+  ]
+}
